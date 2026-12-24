@@ -4,6 +4,18 @@ const DEFAULT_BACKEND_URL = "http://127.0.0.1:8000/api/ask";
 const ENV_BACKEND_URL = process.env.RAG_API_URL || DEFAULT_BACKEND_URL;
 const DEFAULT_TIMEOUT_MS = 70000;
 
+function normalizeBackendUrl(rawUrl) {
+  if (!rawUrl) {
+    return DEFAULT_BACKEND_URL;
+  }
+
+  const trimmed = rawUrl.trim().replace(/\/+$/, "");
+  if (trimmed.endsWith("/api/ask")) {
+    return trimmed;
+  }
+  return `${trimmed}/api/ask`;
+}
+
 function parseTimeoutMs(rawValue) {
   const parsed = Number(rawValue);
   if (!Number.isFinite(parsed) || parsed < 1000) {
@@ -19,9 +31,10 @@ function uniqueUrls(urls) {
 }
 
 function buildBackendCandidates(primaryUrl) {
-  const localhostVariant = primaryUrl.replace("127.0.0.1", "localhost");
-  const loopbackVariant = primaryUrl.replace("localhost", "127.0.0.1");
-  return uniqueUrls([primaryUrl, localhostVariant, loopbackVariant]);
+  const normalizedPrimary = normalizeBackendUrl(primaryUrl);
+  const localhostVariant = normalizedPrimary.replace("127.0.0.1", "localhost");
+  const loopbackVariant = normalizedPrimary.replace("localhost", "127.0.0.1");
+  return uniqueUrls([normalizedPrimary, localhostVariant, loopbackVariant]);
 }
 
 async function postToBackend(url, payload) {
@@ -55,6 +68,17 @@ export async function POST(request) {
         const data = await apiResponse.json().catch(() => null);
 
         if (!apiResponse.ok) {
+          if (apiResponse.status === 405) {
+            return NextResponse.json(
+              {
+                error:
+                  "Backend returned 405 Method Not Allowed. Ensure RAG_API_URL points to the POST endpoint /api/ask.",
+                tried: candidates,
+              },
+              { status: 405 }
+            );
+          }
+
           return NextResponse.json(
             { error: data?.detail || data?.error || "RAG backend request failed." },
             { status: apiResponse.status }
@@ -84,4 +108,13 @@ export async function POST(request) {
       { status: 500 }
     );
   }
+}
+
+export async function GET() {
+  return NextResponse.json(
+    {
+      message: "Use POST /api/ask with JSON body: { question, top_k }.",
+    },
+    { status: 200 }
+  );
 }
