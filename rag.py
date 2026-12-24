@@ -1,8 +1,10 @@
 from __future__ import annotations
 
+import json
 import os
 from dataclasses import dataclass
 from concurrent.futures import ThreadPoolExecutor, TimeoutError as FuturesTimeoutError
+from pathlib import Path
 from typing import Any
 
 import chromadb
@@ -10,6 +12,8 @@ import chromadb
 from llm import generate_answer
 
 DEFAULT_LLM_TIMEOUT_SECONDS = 60
+DEFAULT_CHROMA_PATH = "chroma_db"
+DEFAULT_CHUNKS_PATH = "chunks.json"
 
 
 @dataclass
@@ -20,13 +24,45 @@ class RetrievedChunk:
 
 
 def _get_collection() -> Any:
-    client = chromadb.PersistentClient(path="chroma_db")
+    chroma_path = os.getenv("CHROMA_PATH", DEFAULT_CHROMA_PATH)
+    chunks_path = Path(os.getenv("CHUNKS_PATH", DEFAULT_CHUNKS_PATH))
+
+    client = chromadb.PersistentClient(path=chroma_path)
+    collection = client.get_or_create_collection("documents")
+
+    if collection.count() > 0:
+        return collection
+
+    if _bootstrap_collection_from_chunks(collection, chunks_path):
+        return collection
+
+    raise RuntimeError(
+        "Chroma collection `documents` is empty and no bootstrap data was found. "
+        "Generate chunks and run `python index.py`, or provide `chunks.json` in deployment."
+    )
+
+
+def _bootstrap_collection_from_chunks(collection: Any, chunks_path: Path) -> bool:
+    if not chunks_path.exists():
+        return False
+
     try:
-        return client.get_collection("documents")
-    except Exception as exc:
-        raise RuntimeError(
-            "Chroma collection `documents` was not found. Run `python index.py` first."
-        ) from exc
+        chunks = json.loads(chunks_path.read_text(encoding="utf-8"))
+    except Exception:
+        return False
+
+    if not isinstance(chunks, list) or not chunks:
+        return False
+
+    try:
+        collection.upsert(
+            ids=[f"{c['source']}-{c['chunk_number']}" for c in chunks],
+            documents=[c["text"] for c in chunks],
+            metadatas=[{"source": c["source"]} for c in chunks],
+        )
+        return collection.count() > 0
+    except Exception:
+        return False
 
 
 def build_rag_prompt(question: str, retrieved_docs: list[str], sources: list[str]) -> str:
