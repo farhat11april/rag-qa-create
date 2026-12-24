@@ -1,0 +1,9 @@
+pypdf
+python-docx
+langchain-text-splitters
+chromadb
+tokenizers==0.22.2
+openai
+python-dotenv
+fastapi
+uvicorn

@@ -1,0 +1,1457 @@
+[
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 1,
+    "text": "Version 1.0  ·  29 October 2026 \nCONTENT EDITOR’S GUIDE \nQatar Creates Website \nContent Editor’s Guide to Page Blocks in Strapi \nManaging website content through the Page Blocks system in the Strapi admin panel. \nDocument Content Editor’s Guide to Page Blocks in Strapi \nVersion Version 1.0 \nPrepared 29 October 2026 \nApplies to Qatar Creates content management system (Strapi 5) and the Qatar Creates public website \nAudience Website content editors. No technical knowledge is assumed."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 2,
+    "text": "Audience Website content editors. No technical knowledge is assumed. \nStatus Six screenshots included; three still to be captured — see Appendix C \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 2 of 55 \nContents \n1. About this guide ......................................................................................................................................................6"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 3,
+    "text": "1.1 How to use it .....................................................................................................................................................6 \n1.2 A note on terminology ......................................................................................................................................6 \n2. Introduction ............................................................................................................................................................7"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 4,
+    "text": "2.1 What Strapi is....................................................................................................................................................7 \n2.2 What the Page Blocks system is........................................................................................................................7 \n2.3 What you can safely manage on your own ......................................................................................................7"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 5,
+    "text": "2.4 What needs the development team .................................................................................................................7 \n3. Logging in and finding your way around.................................................................................................................9 \n3.1 Logging in ..........................................................................................................................................................9"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 6,
+    "text": "3.2 The three parts of the admin panel ..................................................................................................................9 \n3.3 Finding the page you want to edit ..................................................................................................................10 \n3.4 The page editing screen ..................................................................................................................................11"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 7,
+    "text": "4. Understanding pages and Page Blocks .................................................................................................................13 \n4.1 How a page is organised .................................................................................................................................13 \n4.2 Opening and closing a block ...........................................................................................................................13"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 8,
+    "text": "4.3 Working out which block to edit ....................................................................................................................13 \n4.4 The blocks available on this website ..............................................................................................................14 \n4.5 Settings groups you will meet again and again ..............................................................................................15"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 9,
+    "text": "4.5.1 Button ......................................................................................................................................................15 \n4.5.2 Styles ........................................................................................................................................................15 \n4.5.3 Repeatable fields .....................................................................................................................................16"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 10,
+    "text": "4.5.4 Rich text ...................................................................................................................................................16 \n5. Editing existing content ........................................................................................................................................17 \n5.1 The routine that applies to every block ..........................................................................................................17"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 11,
+    "text": "5.1.1 Changing text ...........................................................................................................................................17 \n5.1.2 Replacing a photograph or video .............................................................................................................17 \n5.1.3 Adding an entry to a list inside a block ....................................................................................................17"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 12,
+    "text": "5.1.4 Changing links, buttons and web addresses ............................................................................................17 \n5.1.5 Required fields .........................................................................................................................................18 \n5.1.6 Checking your change on the website .....................................................................................................18"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 13,
+    "text": "5.2 Text, heading and list blocks ...........................................................................................................................19 \n5.2.1 Statement Heading ..................................................................................................................................19 \n5.2.2 Text Intro .................................................................................................................................................19"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 14,
+    "text": "5.2.3 Rich Text Section ......................................................................................................................................20 \n5.2.4 Page Title .................................................................................................................................................20 \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 3 of 55"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 15,
+    "text": "Version 1.0  ·  29 October 2026  ·  Page 3 of 55 \n5.2.5 Our Mission & Value ................................................................................................................................20 \n5.2.6 Pillar Cards ...............................................................................................................................................21"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 16,
+    "text": "5.2.7 Project Milestones ...................................................................................................................................21 \n5.2.8 Numbered Feature Row ..........................................................................................................................21 \n5.2.9 Numbered Steps ......................................................................................................................................22"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 17,
+    "text": "5.2.10 Timeline .................................................................................................................................................22 \n5.2.11 Stats Block ..............................................................................................................................................23 \n5.2.12 FAQ Accordion .......................................................................................................................................23"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 18,
+    "text": "5.3 Hero and feature blocks .................................................................................................................................25 \n5.3.1 Hero Section ............................................................................................................................................25 \n5.3.2 Feature Split .............................................................................................................................................25"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 19,
+    "text": "5.3.3 QC Session ...............................................................................................................................................26 \n5.3.4 Spotlight Card ..........................................................................................................................................26 \n5.3.5 Video Feature ..........................................................................................................................................27"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 20,
+    "text": "5.3.6 Coming Soon Teaser ................................................................................................................................27 \n5.4 Call-to-action blocks .......................................................................................................................................29 \n5.4.1 CTA Section ..............................................................................................................................................29"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 21,
+    "text": "5.4.2 Announcement Bar ..................................................................................................................................29 \n5.4.3 Benefits Grid ............................................................................................................................................29 \n5.5 People blocks ..................................................................................................................................................31"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 22,
+    "text": "5.5.1 Leadership Spotlight ................................................................................................................................31 \n5.5.2 Profile Carousel ........................................................................................................................................31 \n5.5.3 Testimonial Spotlight ...............................................................................................................................31"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 23,
+    "text": "5.5.4 Our Team Staff .........................................................................................................................................32 \n5.6 Event blocks ....................................................................................................................................................33 \n5.6.1 Events Listings ..........................................................................................................................................33"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 24,
+    "text": "5.6.2 Events Highlights......................................................................................................................................33 \n5.6.3 Events Showcase......................................................................................................................................34 \n5.6.4 Events With Download ............................................................................................................................34"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 25,
+    "text": "5.6.5 External Event ..........................................................................................................................................34 \n5.6.6 Past Events ...............................................................................................................................................35 \n5.6.7 Upcoming Experience ..............................................................................................................................35"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 26,
+    "text": "5.6.8 Card Carousel ...........................................................................................................................................36 \n5.7 Membership blocks ........................................................................................................................................38 \n5.7.1 Membership Tier / Pricing .......................................................................................................................38"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 27,
+    "text": "5.7.2 Member Benefits Carousel ......................................................................................................................38 \n5.8 Other content blocks ......................................................................................................................................39 \n5.8.1 Logo Grid / Carousel ................................................................................................................................39"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 28,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 4 of 55 \n5.8.2 Category Tile Grid ....................................................................................................................................39 \n5.8.3 Podcast Episodes .....................................................................................................................................39"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 29,
+    "text": "5.8.4 Publication Promotion .............................................................................................................................40 \n5.8.5 Contact Section ........................................................................................................................................40 \n6. Managing images, videos and files .......................................................................................................................42"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 30,
+    "text": "6.1 The Media Library ...........................................................................................................................................42 \n6.2 Uploading a new file .......................................................................................................................................42 \n6.3 Replacing a picture already used on a page ...................................................................................................42"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 31,
+    "text": "6.4 File formats this project accepts .....................................................................................................................42 \n6.5 Sizes and proportions .....................................................................................................................................43 \n6.6 Cropping and what the website does to your picture ....................................................................................43"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 32,
+    "text": "6.7 Avoiding broken and wrong pictures ..............................................................................................................43 \n7. Saving, publishing and checking ...........................................................................................................................44 \n7.1 Draft and published are two different things .................................................................................................44"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 33,
+    "text": "7.2 Saving ..............................................................................................................................................................44 \n7.3 Publishing and unpublishing ...........................................................................................................................44 \n7.4 Checking the result .........................................................................................................................................44"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 34,
+    "text": "7.5 Why a change may not appear at once ..........................................................................................................45 \n8. Adding, reordering and removing Page Blocks .....................................................................................................46 \n8.1 Adding a block.................................................................................................................................................46"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 35,
+    "text": "8.2 Choosing the right block type .........................................................................................................................46 \n8.3 Reordering blocks ...........................................................................................................................................46 \n8.4 Duplicating ......................................................................................................................................................47"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 36,
+    "text": "8.5 Removing a block ............................................................................................................................................47 \n9. Common mistakes and troubleshooting ..............................................................................................................48 \n9.1 Specific to this website ...................................................................................................................................48"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 37,
+    "text": "9.2 General Strapi troubleshooting ......................................................................................................................48 \n10. Best practice and safety ......................................................................................................................................50 \n10.1 Before you start editing ................................................................................................................................50"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 38,
+    "text": "10.2 Before you publish ........................................................................................................................................50 \n10.3 Working safely ..............................................................................................................................................50 \n11. Quick reference ..................................................................................................................................................51"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 39,
+    "text": "11.1 The usual routine ..........................................................................................................................................51 \n11.2 One-line answers ..........................................................................................................................................51 \nAppendix A. The content behind the blocks .............................................................................................................52"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 40,
+    "text": "Appendix B. Working in Arabic .................................................................................................................................53 \nAppendix C. Screenshots still to be captured ...........................................................................................................54 \nFigures already included .......................................................................................................................................54"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 41,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 5 of 55 \nFigures still to be captured ...................................................................................................................................54 \nAppendix D. Notes for the development team ........................................................................................................55"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 42,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 6 of 55 \n1. About this guide \nThis guide explains how to change the content of the Qatar Creates website yourself, using the Strapi admin \npanel. It describes this website as it is actually built: every block, field name and setting in it was taken from the \nproject’s own configuration, so what you read here matches what you will see on screen. \n1.1 How to use it"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 43,
+    "text": "1.1 How to use it \n• If you are new to the system, read sections 2 to 4 first. They explain how a page is put together. \n• When you need to change something specific, go straight to section 5 and find the block that controls it. \n• Section 7 explains saving and publishing. Read it before you publish for the first time. \n• Section 11 is a one-page summary you can keep beside you. \n1.2 A note on terminology \nTerm What it means \nStrapi The admin system where all website content is stored and edited."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 44,
+    "text": "Term What it means \nStrapi The admin system where all website content is stored and edited. \nAdmin panel The website you log into in order to edit content. \nCollection type A list of similar things, for example Pages, People or Partners. You can add and delete entries. \nSingle type A one-off settings entry, for example Global site settings. You can edit it but not add more. \nEntry One item in a collection — one page, one person, one partner."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 45,
+    "text": "Entry One item in a collection — one page, one person, one partner. \nPage Block One section of a page, for example the banner, a set of statistics or a list of questions. \nField One box you type in or choose from inside a block. \nComponent A small reusable group of fields, for example a Button (a label and a web address) used inside \nmany blocks. \nRich text A box with formatting buttons, where you can make text bold, add links and make lists. \nDraft A saved change that visitors cannot see yet."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 46,
+    "text": "Draft A saved change that visitors cannot see yet. \nPublished A change that is live on the public website. \nTicketing system The separate events and membership system this guide refers to as the ticketing system. Its \ninternal name is RCX. \nPlease note  This guide does not cover the ticketing system, the member area, payments or the site navigation menus. Those \nare managed elsewhere. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 47,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 7 of 55 \n2. Introduction \n2.1 What Strapi is \nThe Qatar Creates website is made of two separate parts. The public website is what visitors see. Strapi is a \nprivate admin system, behind a login, where the website’s words and pictures are stored. The website reads its \ncontent from Strapi every time a visitor opens a page."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 48,
+    "text": "content from Strapi every time a visitor opens a page. \nThis means you do not need a developer to change wording, swap a photograph, add a question to a frequently-\nasked-questions list or put a new section on a page. You make the change in Strapi, publish it, and the public \nwebsite picks it up. \n2.2 What the Page Blocks system is \nMost pages on this website are not fixed designs. Each page is a stack of sections, and in Strapi those sections"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 49,
+    "text": "are called Page Blocks. A page entry holds a list of blocks in order, from the top of the page to the bottom. The \nwebsite draws each block in turn, using the design that belongs to that kind of block. \nThere are 40 kinds of block available. Each one corresponds to a section design: there is a block for the big \nbanner at the top of a page, a block for a row of statistics, a block for a list of partner logos, and so on. Section 5 \ndescribes every one of them."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 50,
+    "text": "describes every one of them. \nBecause a page is a list, you can reorder its sections by dragging, add a section by choosing a new block, and \nremove a section by deleting its block — all without a developer. \n2.3 What you can safely manage on your own \n• All wording: headings, introductions, paragraphs, button labels, card titles, questions and answers. \n• Photographs and videos inside blocks: uploading new ones and replacing existing ones."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 51,
+    "text": "• Photographs and videos inside blocks: uploading new ones and replacing existing ones. \n• Links and buttons: changing where a button goes and what it says. \n• Adding, reordering and removing blocks on a page. \n• Adding and editing entries in the supporting collections — People, Partners, Articles, Podcast Episodes, \nPublications, Past Events, External Events, Member Benefits, Membership Tiers and Programme Categories. \n• Search engine wording for a page (the SEO fields)."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 52,
+    "text": "• Search engine wording for a page (the SEO fields). \n• Creating a new page, and publishing or unpublishing one. \n2.4 What needs the development team \nSome things look editable but are not, or carry risk. Please ask the development team before you: \n• Change a page’s Slug (its web address). Existing links to that page, including links shared on social media and \nlinks from other pages, will stop working."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 53,
+    "text": "links from other pages, will stop working. \n• Create a new kind of block, or ask for a new field on an existing block. Every block’s design is built in the \nwebsite’s code. \n• Change event titles, dates, times, prices or photographs for events that come from the ticketing system. \nThose are not stored in Strapi at all (see section 5.6). \n• Change a membership price. The words on the page and the amount actually charged are two different \nthings (see section 5.7)."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 54,
+    "text": "things (see section 5.7). \n• Change the Display Style or Event Card Variant on a Card Carousel block, or the \"name\" setting on a contact \nform field. \n• Delete a Person, Partner, Programme Category or similar entry that is used by blocks on several pages. \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 8 of 55 \n• Add a second language version of a page. The system is prepared for English and Arabic, but at present"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 55,
+    "text": "every page exists in English only. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 9 of 55 \n3. Logging in and finding your way around \n3.1 Logging in \n1. Open the admin panel address in your browser. Your administrator will give you this address; in this guide it \nis written as https://<your-strapi-address>/admin. \n2. Enter the email address and password you were given. If you do not have an account, ask your"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 56,
+    "text": "2. Enter the email address and password you were given. If you do not have an account, ask your \nadministrator to create one for you. \n3. Select Login. \nSecurity  Never share your login. Everyone who edits content should have their own account, so that the record of who \nchanged what stays accurate. If you think someone else knows your password, change it from the account menu immediately. \n \nFigure 1. The Strapi login screen. Enter your own email address and password here."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 57,
+    "text": "Figure 1. The Strapi login screen. Enter your own email address and password here. \n3.2 The three parts of the admin panel \nOnce you are in, the left-hand side of the screen has a narrow strip of icons and, next to it, a list. The icons are \nthe main areas: \nArea What it is for \nContent Manager Where you edit content. This is where you will spend almost all of your time. \nMedia Library All uploaded photographs, videos and files in one place."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 58,
+    "text": "Media Library All uploaded photographs, videos and files in one place. \nMarketplace / Plugins Add-ons. You will not normally need these. \nSettings Accounts, permissions and system settings. Normally reserved for administrators."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 59,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 10 of 55 \n \nFigure 2. The home screen after logging in. The icons down the far left are the main areas; Content Manager is the second one, the pen. The \npanels show what was last edited and last published. \n3.3 Finding the page you want to edit \n4. Select Content Manager in the left-hand strip. \n5. Under Collection Types, select Pages. You will see a table of every page on the website."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 60,
+    "text": "5. Under Collection Types, select Pages. You will see a table of every page on the website. \n6. Find your page by its Title, or type part of the title into the search box. The Slug column tells you the page’s \nweb address, which is often the quickest way to be sure you have the right one. \n7. Select the row to open the page for editing. \nThe pages currently on the website are listed below, with the web address each one answers to. The address is"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 61,
+    "text": "the site address followed by the language code and the slug, for example https://<your-website-\naddress>/en/about-us. \nPage title in Strapi Slug (web address) \nHome home-page  (shown at the site root) \nAbout Us | Qatar Creates about-us \nPower of culture power-of-culture \nExperience experience \nQC programs | Qatar creates qc-programs \nQC Season | Qatar Creates qc-season \nQC Festivals | Qatar Creates qc-festivals \nQC Talk | Qatar Creates qc-talk \nQC Open Calls | Qatar Creates qc-open-calls"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 62,
+    "text": "QC Talk | Qatar Creates qc-talk \nQC Open Calls | Qatar Creates qc-open-calls \nChefs In Residence chefs-in-residence \nMembership membership \nMedia news | Qatar Creates media-news"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 63,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 11 of 55 \nPage title in Strapi Slug (web address) \nContact Us contact \nPrivacy policy qc-privacy-policy \nTerms and conditions qc-terms-and-conditions \nTwo addresses to check with the team  The Membership page and the Media news page are stored in Strapi but their slugs"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 64,
+    "text": "clash with addresses the website reserves for other purposes, so they may not open on the public site. Please confirm with the \ndevelopment team before relying on either address. \n \nFigure 3. The Pages list. Collection Types are listed down the left, with Pages selected. Use the search icon or Filters to narrow the list, and \nthe language selector at the top right to switch between English and Arabic. \n3.4 The page editing screen \nOpening a page gives you one long form. From top to bottom it holds:"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 65,
+    "text": "3.4 The page editing screen \nOpening a page gives you one long form. From top to bottom it holds: \nPart of the screen What it holds \nTitle The page’s name. This is used in the Strapi list and as a fallback page title. Required. \nSlug The page’s web address. Required, and no two pages may share one. Changing it changes \nthe address — see section 2.4. \nBlocks The page’s sections, in order. This is the Page Blocks list, and it is where almost all of your \nediting happens."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 66,
+    "text": "editing happens. \nSEO The wording search engines and social media show for this page: Meta Title, Meta \nDescription and Share Image. If you open this group, Meta Title and Meta Description both \nbecome required. \nRight-hand panel The publishing controls, the document status (Draft / Published / Modified) and the \nlanguage selector."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 67,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 12 of 55 \n \nFigure 4. The About Us page open for editing: Title and Slug at the top, the Blocks list with its five sections collapsed, the SEO group below, \nand the Publish and Save buttons in the panel on the right."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 68,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 13 of 55 \n4. Understanding pages and Page Blocks \n4.1 How a page is organised \nScroll down a page entry and you reach a heading called Blocks. Underneath it is a numbered list of collapsed \ngrey bars, one per section of the page. Each bar shows the kind of block it is — Hero Section, FAQ Accordion, \nStats Block and so on."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 69,
+    "text": "Stats Block and so on. \nThe order of these bars is the order of the sections on the website. The first bar is the top of the page; the last \nbar is the bottom. \n4.2 Opening and closing a block \nSelect the small arrow at the left of a block’s bar, or the bar itself, to open it. The block expands to show its \nfields. Select it again to close it. Only open the block you are editing — a page with every block open is very long \nand easy to get lost in."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 70,
+    "text": "and easy to get lost in. \n \nFigure 5. The same page with its first block opened. Each block bar carries, on its right, a dustbin to delete the block, a six-dot handle to drag \nit, and a menu of further actions. \n4.3 Working out which block to edit \nIf you know what you want to change on the website but not which block controls it, work from the page \ndownwards: \n8. Open the public website page in another browser tab and count the sections from the top until you reach \nthe one you want to change."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 71,
+    "text": "the one you want to change. \n9. In Strapi, count the same number down the Blocks list. The names usually make it obvious — the banner at \nthe top is a Hero Section, a set of questions is a FAQ Accordion. \n10. Open that block and look for the heading text you can see on the website. If the heading matches, you \nhave the right block. \n11. If two blocks look alike, the heading wording is the reliable way to tell them apart."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 72,
+    "text": "11. If two blocks look alike, the heading wording is the reliable way to tell them apart. \n12. If you still cannot find it, use section 5: each block’s entry says what it does and which pages currently \nuse it."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 73,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 14 of 55 \n4.4 The blocks available on this website \nAll 40 blocks are listed below, with the pages that currently use them. A dash means the block is available to use \nbut is not on any published page yet. Section 5 describes each one in full. \nBlock Section Pages currently using it \nStatement Heading 5.2 home-page \nText Intro 5.2 —"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 74,
+    "text": "Block Section Pages currently using it \nStatement Heading 5.2 home-page \nText Intro 5.2 — \nRich Text Section 5.2 qc-privacy-policy, qc-terms-and-conditions \nPage Title 5.2 qc-privacy-policy, qc-terms-and-conditions \nOur Mission & Value 5.2 about-us \nPillar Cards 5.2 home-page \nProject Milestones 5.2 power-of-culture \nNumbered Feature Row 5.2 home-page \nNumbered Steps 5.2 qc-open-calls \nTimeline 5.2 about-us, chefs-in-residence \nStats Block 5.2 about-us, qc-talk"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 75,
+    "text": "Timeline 5.2 about-us, chefs-in-residence \nStats Block 5.2 about-us, qc-talk \nFAQ Accordion 5.2 chefs-in-residence, contact, home-page, qc-programs \nHero Section 5.3 about-us, chefs-in-residence, experience, home-page, power-of-culture, qc-\nfestivals, qc-open-calls, qc-programs, qc-season, qc-talk \nFeature Split 5.3 about-us, chefs-in-residence, experience, home-page \nQC Session 5.3 home-page \nSpotlight Card 5.3 — \nVideo Feature 5.3 — \nComing Soon Teaser 5.3 — \nCTA Section 5.4 home-page, qc-festivals"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 76,
+    "text": "Video Feature 5.3 — \nComing Soon Teaser 5.3 — \nCTA Section 5.4 home-page, qc-festivals \nAnnouncement Bar 5.4 — \nBenefits Grid 5.4 — \nLeadership Spotlight 5.5 about-us, power-of-culture \nProfile Carousel 5.5 chefs-in-residence \nTestimonial Spotlight 5.5 qc-open-calls \nOur Team Staff 5.5 contact \nEvents Listings 5.6 experience, qc-festivals, qc-programs, qc-season, qc-talk \nEvents Highlights 5.6 qc-festivals, qc-season \nEvents Showcase 5.6 about-us, qc-programs, qc-season"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 77,
+    "text": "Events Showcase 5.6 about-us, qc-programs, qc-season \nEvents With Download 5.6 qc-festivals \nExternal Event 5.6 qc-festivals, qc-season \nPast Events 5.6 home-page \nUpcoming Experience 5.6 home-page \nCard Carousel 5.6 chefs-in-residence, experience, home-page, power-of-culture, qc-open-calls, \nqc-programs, qc-season, qc-talk \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 15 of 55 \nBlock Section Pages currently using it"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 78,
+    "text": "Version 1.0  ·  29 October 2026  ·  Page 15 of 55 \nBlock Section Pages currently using it \nMembership Tier / Pricing 5.7 — \nMember Benefits Carousel 5.7 — \nLogo Grid / Carousel 5.8 chefs-in-residence, membership, qc-talk \nCategory Tile Grid 5.8 qc-programs \nPodcast Episodes 5.8 power-of-culture \nPublication Promotion 5.8 power-of-culture \nContact Section 5.8 contact \n4.5 Settings groups you will meet again and again"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 79,
+    "text": "Contact Section 5.8 contact \n4.5 Settings groups you will meet again and again \nSeveral small groups of fields appear inside many different blocks. Learn these once and they make sense \neverywhere. \n4.5.1 Button \nA button or a link. It has four fields: \nField as it appears in Strapi What it controls on the website Required? \nlabel The words on the button, for example \"Learn more\". Required. Yes \nurl Where the button goes. Required. See section 5.1.4 for how to write it. Yes"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 80,
+    "text": "url Where the button goes. Required. See section 5.1.4 for how to write it. Yes \nstyle primary (the strong button), secondary (the lighter one) or text-link (a \nplain underlined link). \nNo \nopenInNewTab Switch on to open the link in a new browser tab. Use it for links to other \norganisations’ websites. \nNo \n4.5.2 Styles \nMost blocks have a group called Styles (sometimes Style). It never changes the words, only the appearance. The \nsettings you will see most are:"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 81,
+    "text": "settings you will see most are: \nField as it appears in Strapi What it controls on the website Required? \nbackgroundVariant The band behind the section: light (white or pale grey), dark (the deep \nplum colour) or brand (the soft pink). \nNo \ntextColorVariant light or dark text. The website normally works this out from the \nbackground; use this only to correct it. \nNo \nalignment left, center or right. No \nlayout On blocks that have more than one design, this chooses which design is"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 82,
+    "text": "layout On blocks that have more than one design, this chooses which design is \nused. The choices differ per block and are listed with each block in section \n5. \nNo \nimagePosition Whether the photographs sit on the left or the right of the text. No \nshowNavArrows Whether a carousel shows its previous / next arrows. No \nNot every style setting applies  A few blocks ignore some of the settings in their Styles group — for example Announcement"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 83,
+    "text": "Bar, Benefits Grid, Coming Soon Teaser and Member Benefits Carousel use only the background setting. Where this is the case \nit is noted with the block in section 5. If a style change has no visible effect, that is the likely reason. \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 16 of 55 \n4.5.3 Repeatable fields \nWhere a block holds a list — cards, questions, steps, statistics, buttons — Strapi shows it as a numbered list of"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 84,
+    "text": "smaller bars. Under the list is a button that reads Add an entry. Each entry has its own drag handle for \nreordering and its own delete icon. \n4.5.4 Rich text \nFields described as rich text give you a small toolbar: bold, italic, headings, lists, links and quotes. Two \nconventions are worth knowing on this website: \n• In several display blocks — Statement Heading, Text Intro, QC Session — each paragraph you type becomes \none separate line of the large display text. Press Enter deliberately."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 85,
+    "text": "one separate line of the large display text. Press Enter deliberately. \n• In those same blocks, text you make bold is drawn in the brand pink rather than in heavy type. That is \nintentional. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 17 of 55 \n5. Editing existing content \nThis section begins with the routine that applies to every block, then describes each of the 40 blocks in turn."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 86,
+    "text": "Read 5.1 once; after that you only need the entry for the block you are editing. \n5.1 The routine that applies to every block \n5.1.1 Changing text \n13. Content Manager → Pages → the page you want. \n14. Scroll to Blocks and open the block you need. \n15. Select the text in the field and type the replacement. Plain fields accept text only; rich-text fields also \ngive you bold, links and lists. \n16. Select Save. Your change is saved as a draft and is not yet public. \n17. Select Publish to make it public."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 87,
+    "text": "17. Select Publish to make it public. \n18. Open the public page in another tab and check the result (section 7.4). \n5.1.2 Replacing a photograph or video \n19. Open the block and find the media field. \n20. Hover over the existing picture. A small toolbar appears over it with a pencil (edit the file’s details) and a \ncross (remove it from this field). \n21. Select the cross to remove the current picture. This only removes it from this field — the file stays in the \nMedia Library."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 88,
+    "text": "Media Library. \n22. Select the field’s Add or Click to add an asset area. The Media Library opens. \n23. Either choose a picture that is already there, or select Add more assets and upload a new one from your \ncomputer. \n24. Select Finish, then Save, then Publish. \nSection 6 covers sizes, formats and alternative text in detail. \n5.1.3 Adding an entry to a list inside a block \n25. Open the block and find the list, for example Items on a FAQ Accordion."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 89,
+    "text": "25. Open the block and find the list, for example Items on a FAQ Accordion. \n26. Select Add an entry at the bottom of the list. A new empty bar appears. \n27. Open it and fill in its fields. Fields marked with a red asterisk must be filled in or the page will not save. \n28. To change the order, drag an entry by the six-dot handle on its left. \n29. To delete an entry, select the dustbin icon on its right. \n30. Save, then Publish. \n5.1.4 Changing links, buttons and web addresses"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 90,
+    "text": "30. Save, then Publish. \n5.1.4 Changing links, buttons and web addresses \nA button has a Label (the words) and a URL (the destination). How you write the destination matters: \nWhat you want What to type Example \nA page on this website A slash followed by the slug. Do not include the \nlanguage code — the website adds the visitor’s own \nlanguage. \n/about-us \nAnother organisation’s \nwebsite \nThe full address including https:// https://example.com"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 91,
+    "text": "Another organisation’s \nwebsite \nThe full address including https:// https://example.com \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 18 of 55 \nWhat you want What to type Example \nAn email address mailto: followed by the address mailto:info@example.com \nA telephone number tel: followed by the number tel:+97400000000 \nA section further down the \nsame page \nA hash followed by the section name in lower case with"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 92,
+    "text": "A section further down the \nsame page \nA hash followed by the section name in lower case with \nhyphens instead of spaces \n#active-open-calls \nLinks are checked before they are shown  The website only accepts the five forms above. Anything else — a bare address such \nas \"about-us\" with no slash, a typing mistake, or an unusual kind of link — is treated as unsafe and the button is simply not"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 93,
+    "text": "shown. So a button that has vanished from the website is almost always a URL that needs a leading slash or an https://. \nJump links are worth one extra note: the section name is made automatically from that section’s heading. \n\"Active Open Calls\" becomes #active-open-calls, and a leading \"The\", \"A\" or \"An\" is dropped, so \"The Podcast\" \nbecomes #podcast. If you reword a heading, any jump link pointing at it stops working and must be updated too. \n5.1.5 Required fields"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 94,
+    "text": "5.1.5 Required fields \nStrapi marks a required field with a red asterisk next to its name. If you try to save with one empty, the page \ndoes not save and the field is outlined in red with a message underneath. The required fields on this website are: \nWhere What must be filled in \nEvery page Title and Slug. The Slug must also be different from every other page’s. \nSEO group (if you open it) Meta Title and Meta Description. \nHero Section Background Media and Heading. \nStatement Heading Heading."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 95,
+    "text": "Hero Section Background Media and Heading. \nStatement Heading Heading. \nEvents Listings Title, and the events category inside Events From. \nEvents Highlights, Events Showcase The Events From group, including its events category. \nEvents With Download The Events list, and a File To Download on every entry in it. \nVideo Feature Video. \nPodcast Episodes Title and at least one Podcast Episode. \nInside lists Most list entries have one or two required fields — a question, a card title, a statistic’s"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 96,
+    "text": "figure and label. They are listed with each block below. \n5.1.6 Checking your change on the website \nAfter publishing, open the public page in a separate browser tab and reload it. If the change is not there, wait a \nminute and reload again — section 7.5 explains why, and what to do if it still does not appear. \nFigure 5 in section 4.2 shows an opened block with all of these in view: a media field with its small hover toolbar,"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 97,
+    "text": "plain text fields beside it, and an empty repeatable list waiting for its first entry. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 19 of 55 \n5.2 Text, heading and list blocks \nThese blocks hold wording only, or wording with small pictures. They are the safest blocks to edit and the ones \nyou will change most often. \n5.2.1 Statement Heading"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 98,
+    "text": "you will change most often. \n5.2.1 Statement Heading \nWhat it is for.  One large sentence across the full width of the page, used as a statement between sections. A \nsmall square photo can be set inside the sentence. \nWhere to find it.  Content Manager → Pages → home-page → Blocks → Statement Heading. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The sentence itself. This is a rich-text field: each paragraph becomes one"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 99,
+    "text": "heading The sentence itself. This is a rich-text field: each paragraph becomes one \nline. Bold text is drawn in the brand pink. \nYes \ninlineImage The small square photo set inside the sentence (32px on phones, 112px on \ndesktop). You may add more than one; they are used in order. \nNo \nStyles → backgroundVariant The band behind the sentence: Light (white), Dark (deep plum) or Brand \n(soft pink). \nNo"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 100,
+    "text": "(soft pink). \nNo \nWhere the photo goes.  Type [image] in the sentence at the point where the photo should sit. If you do not, the website places \nit at the first run of two or more spaces, and failing that between the two words closest to the middle of the sentence. A \nStatement Heading that has a photo will always show it somewhere. \nKeep it short.  A very long heading is automatically set one size smaller on desktop so the band still fits the screen."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 101,
+    "text": "Save, then Publish, then check the page as in section 5.1. \n5.2.2 Text Intro \nWhat it is for.  A short standalone statement in the large display typeface — used for an introductory paragraph \nthat is not a page heading. \nWhere to find it.  This block is available but is not on any published page at present. To use it, add it to a page as \ndescribed in section 8. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required?"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 102,
+    "text": "What each field controls: \nField as it appears in Strapi What it controls on the website Required? \nbody The statement. Rich text: each paragraph is one line of the statement, and \nbold text is drawn in brand pink. \nNo \ntextIntroStyle → \nshowAccentBar \nShows a thin pink bar at the start of the text. No \ntextIntroStyle → \nbackgroundVariant \nLight, Dark or Brand band. No \ntextIntroStyle → \ntextColorVariant \nLight or dark text, when the automatic choice is wrong. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 103,
+    "text": "textIntroStyle → \ntextColorVariant \nLight or dark text, when the automatic choice is wrong. No \ntextIntroStyle → alignment Left or centred. No \nRepeatable style.  Text Intro Style is a repeatable component in Strapi, but only the first entry is used. Do not add a second one. \nSave, then Publish, then check the page as in section 5.1. \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 20 of 55 \n5.2.3 Rich Text Section"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 104,
+    "text": "Version 1.0  ·  29 October 2026  ·  Page 20 of 55 \n5.2.3 Rich Text Section \nWhat it is for.  An ordinary block of body copy with a heading — the block the legal pages (Privacy Policy, Terms \nand Conditions) are built from. \nWhere to find it.  Content Manager → Pages → qc-privacy-policy, qc-terms-and-conditions → Blocks → Rich Text \nSection. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required?"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 105,
+    "text": "What each field controls: \nField as it appears in Strapi What it controls on the website Required? \nsectionTitle The heading above the text. Leave it empty and the text is treated as the \npage introduction instead. \nNo \nbody The body copy. Rich text: paragraphs, bold, italic, links and bulleted or \nnumbered lists. \nNo \nThey join up.  Several Rich Text Sections placed one after another are laid out as a single column of text. On a page that starts"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 106,
+    "text": "with a Page Title block, that column sits beside the Page Title photo. This is how the legal pages are built, so do not put another \nblock between them. \nHeadings are title-cased.  On desktop the website capitalises each word of the section title automatically. \nSave, then Publish, then check the page as in section 5.1. \n5.2.4 Page Title \nWhat it is for.  The dark header panel used by the legal pages: an \"Updated\" date and the page title over a tinted \nphoto."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 107,
+    "text": "photo. \nWhere to find it.  Content Manager → Pages → qc-privacy-policy, qc-terms-and-conditions → Blocks → Page \nTitle. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \ntitle The large title shown in the panel. No \nupdatedDate The date shown above the title as the \"Updated\" line. Pick it from the date \nchooser. \nNo \nbackgroundImage The photo behind the title. It is drawn darkened and tinted, so a busy \nphoto still works. \nNo"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 108,
+    "text": "photo still works. \nNo \nPair it with Rich Text.  Put a Page Title immediately before the Rich Text Sections it belongs to. On desktop the panel stays in \nplace while the text scrolls beside it. \nSave, then Publish, then check the page as in section 5.1. \n5.2.5 Our Mission & Value \nWhat it is for.  A heading and introduction above a set of value cards, each with a title and a short statement. \nWhere to find it.  Content Manager → Pages → about-us → Blocks → Our Mission & Value. \nWhat each field controls:"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 109,
+    "text": "What each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. No \ndescription The introduction under the heading. Rich text. No \nvalueCard (repeatable) → title The card’s title. Yes \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 21 of 55 \nField as it appears in Strapi What it controls on the website Required?"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 110,
+    "text": "Field as it appears in Strapi What it controls on the website Required? \nvalueCard → description The short statement under the card title. Rich text. No \nvalueCard → icon An icon image for the card. No \nAdd or remove cards.  Use Add an entry under Value Card to add one, and the drag handle to the left of a card to reorder. The \nsix-dot handle appears when you hover over the card’s title bar. \nSave, then Publish, then check the page as in section 5.1. \n5.2.6 Pillar Cards"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 111,
+    "text": "Save, then Publish, then check the page as in section 5.1. \n5.2.6 Pillar Cards \nWhat it is for.  The homepage \"Our Mission\" section: a title, a subtitle, a secondary column heading and a row of \nlarge photo cards. \nWhere to find it.  Content Manager → Pages → home-page → Blocks → Pillar Cards. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section title. Line breaks you type are kept. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 112,
+    "text": "heading The section title. Line breaks you type are kept. No \nsubtitle / subHeading subHeading is the smaller heading beside the cards; the block also has a \nsubHeading-style line under the title. \nNo \ndescription Introductory copy. Rich text. No \nbutton (repeatable) The \"Learn more\" links. Each needs a Label and a URL. No \ncard (repeatable) → title The title shown over the card photo. No \ncard → cardImage The card photo. No \ncard → description Text revealed under the title. Rich text. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 113,
+    "text": "card → description Text revealed under the title. Rich text. No \nStyle → backgroundVariant Light, Dark or Brand band. No \nThree cards is the design.  The section was designed for exactly three cards. One or two cards spread across the row; four cards \nmake two rows of two; five or more make rows of three. Ask the development team before changing the count if the layout \nmatters. \nSave, then Publish, then check the page as in section 5.1. \n5.2.7 Project Milestones"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 114,
+    "text": "matters. \nSave, then Publish, then check the page as in section 5.1. \n5.2.7 Project Milestones \nWhat it is for.  A heading with a staggered row of small cards, each showing a year and a title. \nWhere to find it.  Content Manager → Pages → power-of-culture → Blocks → Project Milestones. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. No \nitems (repeatable) → year The year or label on the card. Yes"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 115,
+    "text": "heading The section heading. No \nitems (repeatable) → year The year or label on the card. Yes \nitems → title The milestone title. Yes \nitems → variant Light or Dark card. Defaults to Light. No \nSave, then Publish, then check the page as in section 5.1. \n5.2.8 Numbered Feature Row \nWhat it is for.  A row of numbered cards. Two designs: cards over a full-width photo (the homepage \"Unlock the \nBest of Qatar Creates\"), or a flat stepped row (used for years on the Power of Culture page)."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 116,
+    "text": "Best of Qatar Creates\"), or a flat stepped row (used for years on the Power of Culture page). \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 22 of 55 \nWhere to find it.  Content Manager → Pages → home-page → Blocks → Numbered Feature Row. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 117,
+    "text": "heading The section heading. No \nbackgroundImage The full-width photo behind the cards. Used by the \"scroll over image\" \nlayout. \nNo \nitems (repeatable) → label The number (for example 01) or the year (for example 2023) shown above \nthe title. \nYes \nitems → title The card title. Yes \nitems → description The card text. Rich text. No \nStyles → layout Horizontal scroll over image, or Flat row. No \nStyles → textColorVariant Light or dark text. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 118,
+    "text": "Styles → textColorVariant Light or dark text. No \nTwo things are not editable yet.  The individual cards have no photo field, and the play button on the photo layout has nothing \nto play — there is no video field on this block. Both need development work. \nSave, then Publish, then check the page as in section 5.1. \n5.2.9 Numbered Steps \nWhat it is for.  A \"How it works\" / \"Steps to join\" list: one numbered row per step. The number comes from the \nstep’s position in the list, not from a field."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 119,
+    "text": "step’s position in the list, not from a field. \nWhere to find it.  Content Manager → Pages → qc-open-calls → Blocks → Numbered Steps. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. No \nheaderSupportingText Introductory copy beside the heading. Adding this switches the section to \nthe wider \"titled\" design. \nNo \nbutton A call-to-action beside the heading. Needs a Label and a URL. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 120,
+    "text": "No \nbutton A call-to-action beside the heading. Needs a Label and a URL. No \nsteps (repeatable) → title The step’s wording. No \nsteps → description A paragraph under the step title. Rich text. No \nsteps → image A small photo beside the step. No \nStyles → backgroundVariant Light, Dark or Brand band. No \nThe numbers renumber themselves.  Reorder the steps and they are renumbered automatically. Never type the number into \nthe title."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 121,
+    "text": "the title. \nDescriptions change the design.  If any step has a description, the whole section switches to the design with titles and \nparagraphs. If no step has one, each step is shown as a single large statement. \nSave, then Publish, then check the page as in section 5.1. \n5.2.10 Timeline \nWhat it is for.  Two designs from one block: a vertical timeline with a year per stop, or a plain list of feature \nrows. \nWhere to find it.  Content Manager → Pages → about-us, chefs-in-residence → Blocks → Timeline."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 122,
+    "text": "Where to find it.  Content Manager → Pages → about-us, chefs-in-residence → Blocks → Timeline. \nWhat each field controls: \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 23 of 55 \nField as it appears in Strapi What it controls on the website Required? \nitems (repeatable) → year The year of the stop. Fill it in and the block becomes a vertical timeline; \nleave every year empty and it becomes a row list instead. \nNo"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 123,
+    "text": "leave every year empty and it becomes a row list instead. \nNo \nitems → categoryTag A small pill label above the title. No \nitems → title The entry title. Yes \nitems → description The entry text. Rich text. No \nitems → image The photo for the entry. No \nStyles → alternateImageSide Zig-zags the photos from side to side. On by default. No \nStyles → backgroundVariant Light, Dark or Brand band. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 124,
+    "text": "Styles → backgroundVariant Light, Dark or Brand band. No \nThe intro entry.  On the timeline design, the first entry with no image is treated as the introduction and is centred on the \ntimeline line. \nNo section heading.  This block has no heading field. If you need a heading above the timeline, place a Statement Heading or \nRich Text Section before it. \nSave, then Publish, then check the page as in section 5.1. \n5.2.11 Stats Block"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 125,
+    "text": "Save, then Publish, then check the page as in section 5.1. \n5.2.11 Stats Block \nWhat it is for.  A set of headline figures, with an optional companion photo and caption. \nWhere to find it.  Content Manager → Pages → about-us, qc-talk → Blocks → Stats Block. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. No \nstats (repeatable) → value The figure, for example 20,000+. Yes \nstats → label What the figure counts. Yes"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 126,
+    "text": "stats → label What the figure counts. Yes \ncompanionImage The photo beside the figures. Used by the Stacked list layout. No \ncompanionText The caption under that photo. Rich text. No \nStyles → layout Masonry (staggered cards), Stacked list (bars beside the photo) or Row. No \nStyles → backgroundVariant Light, Dark or Brand band. No \nStyles → textColorVariant Light or dark text. No \nFigures count up.  A value that begins with a number animates upwards from zero as the section comes into view. Any other"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 127,
+    "text": "value is shown exactly as typed. \nSave, then Publish, then check the page as in section 5.1. \n5.2.12 FAQ Accordion \nWhat it is for.  A list of questions that open and close. The first question is open when the page loads. \nWhere to find it.  Content Manager → Pages → chefs-in-residence, contact, home-page, qc-programs → Blocks \n→ FAQ Accordion. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The heading beside the questions. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 128,
+    "text": "heading The heading beside the questions. No \nitems (repeatable) → question The question. Yes \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 24 of 55 \nField as it appears in Strapi What it controls on the website Required? \nitems → answer The answer. Rich text — paragraphs, bold, links and lists all work. No \nStyles → backgroundVariant Light, Dark or Brand band. No \nSave, then Publish, then check the page as in section 5.1."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 129,
+    "text": "Save, then Publish, then check the page as in section 5.1. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 25 of 55 \n5.3 Hero and feature blocks \nThese are the large photo-led sections, including the banner at the top of every page. \n5.3.1 Hero Section \nWhat it is for.  The large banner at the top of a page: a photo or video filling the screen, with the page title over \nit."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 130,
+    "text": "it. \nWhere to find it.  Content Manager → Pages → about-us, chefs-in-residence, experience, home-page, power-of-\nculture, qc-festivals, qc-open-calls, qc-programs, qc-season, qc-talk → Blocks → Hero Section. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nbackgroundMedia The photo or video behind the title. This field is required — Strapi will not \nlet you save the page without it. \nYes \nheading The large title. Required. Yes"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 131,
+    "text": "let you save the page without it. \nYes \nheading The large title. Required. Yes \nbyline A small line above the title. See the warning below: filling this changes the \nwhole banner design. \nNo \ncaptionText A short paragraph under the title. No \nbuttons (repeatable) The buttons on the banner. Each needs a Label and a URL. Style \"primary\" \ngives the frosted-glass button; \"secondary\" gives the light one. \nNo \naudienceTags (repeatable) → \nlabel"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 132,
+    "text": "No \naudienceTags (repeatable) → \nlabel \nThe small audience line under the title, for example \"For families\". No \nmetaTagAndDate A \"TYPE · DATE\" line used by the news-article banner design. See the \nwarning below. \nNo \nStyles → textColorVariant Light or dark text. No \nStyles → alignment Left, centre or right. No \nImportant: the banner design is chosen by which fields you fill.  This block has no layout setting. The website picks the design"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 133,
+    "text": "from the fields that have content, in this order: (1) if metaTagAndDate is filled, you get the news-article banner; (2) if byline is \nfilled with Arabic text you get the bilingual logo-style banner, and with Latin text you get the small-line-above-the-title banner; \n(3) otherwise you get the standard programme banner. On the homepage, the first Hero Section is always the logo-style banner"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 134,
+    "text": "whatever you fill in. If a banner suddenly looks different after an edit, the cause is almost always a newly filled or newly \nemptied byline or metaTagAndDate. \nTitle-only banner.  On the standard programme banner, leaving both captionText and buttons empty gives the very large title-\nonly banner (as on the Experience page). \nSave, then Publish, then check the page as in section 5.1. \n5.3.2 Feature Split"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 135,
+    "text": "Save, then Publish, then check the page as in section 5.1. \n5.3.2 Feature Split \nWhat it is for.  A column of text beside one or more photos. Four designs are available from the Layout setting. \nWhere to find it.  Content Manager → Pages → about-us, chefs-in-residence, experience, home-page → Blocks \n→ Feature Split. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \neyebrow The small line above the heading. Only shown in the Single image layout. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 136,
+    "text": "eyebrow The small line above the heading. Only shown in the Single image layout. No \nheading The heading. Rich text. No \ndescription The body copy. Rich text. No \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 26 of 55 \nField as it appears in Strapi What it controls on the website Required? \nimages (multiple) The photos. They fill the layout’s photo slots in the order you add them —"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 137,
+    "text": "images (multiple) The photos. They fill the layout’s photo slots in the order you add them — \nso the order matters. Single image uses one; Two image split uses two; \nImage collage uses up to five. \nNo \nlogo A logo shown with the text. No \nbutton The main call-to-action. Label and URL. No \nsecondaryButton A second call-to-action. No \nStyles → layout Single image, Two image split, Image collage or Festival panel. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 138,
+    "text": "Styles → layout Single image, Two image split, Image collage or Festival panel. No \nStyles → imagePosition Puts the photos on the left or the right. On the collage layout, Left gives a \ndifferent design from Right. \nNo \nStyles → backgroundVariant Light, Dark or Brand band. No \nStyles → textColorVariant Light or dark text. No \nPhoto order is the layout.  In the Two image split layout the first photo is the narrow one and the second is the wide one. In the"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 139,
+    "text": "collage, the first five photos fill the collage; a sixth and later photos are ignored. Use the drag handle in the media field to \nreorder. \nSave, then Publish, then check the page as in section 5.1. \n5.3.3 QC Session \nWhat it is for.  A deep-plum band with a season headline, an introduction, a button and a photo collage. \nWhere to find it.  Content Manager → Pages → home-page → Blocks → QC Session. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required?"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 140,
+    "text": "What each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheadingText The headline. Rich text — bold runs are drawn in brand pink. No \ndescription The introduction. Rich text. No \nmedia (repeatable) → file The collage photos, used in the order you add them. No \nbutton The call-to-action. Label and URL. No \nstyle → backgroundVariant Light, Dark or Brand band. Defaults to Dark, which is the design. No \nSave, then Publish, then check the page as in section 5.1."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 141,
+    "text": "Save, then Publish, then check the page as in section 5.1. \n5.3.4 Spotlight Card \nWhat it is for.  One full-width photo with a card over it — used to feature a single past event or a single \nexhibition. \nWhere to find it.  This block is available but is not on any published page at present. To use it, add it to a page as \ndescribed in section 8. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nbackgroundImage The full-width photo. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 142,
+    "text": "backgroundImage The full-width photo. No \ntagLabel The small label on the card (for example the venue). No \ntitle The card title. No \ndescription The card text. Rich text. No \nmetaRow The small facts on the card. This is a JSON field — see the warning below. No \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 27 of 55 \nField as it appears in Strapi What it controls on the website Required?"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 143,
+    "text": "Field as it appears in Strapi What it controls on the website Required? \nbutton (repeatable) The call-to-action. Adding one switches the card to the frosted-panel \ndesign; leaving it empty gives the white-card design. \nNo \nStyle → textColorVariant / \nalignment \nText colour and alignment. No \nThe metaRow field needs exact formatting.  metaRow must be written as JSON, for example: \n[{\"label\":\"Attendance\",\"value\":\"20,000+\"},{\"label\":\"Year\",\"value\":\"2024\"}]. A missing bracket or comma will stop the page from"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 144,
+    "text": "saving. If you are not comfortable with this, ask the development team to fill it. An entry whose label is \"Price\" is shown as the \nprice on the button design. \nSave, then Publish, then check the page as in section 5.1. \n5.3.5 Video Feature \nWhat it is for.  A heading and description above a full-width video. The still image shows with a play button until \nthe visitor clicks it. \nWhere to find it.  This block is available but is not on any published page at present. To use it, add it to a page as"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 145,
+    "text": "described in section 8. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. No \ndescription The copy under the heading. No \nvideo The video file. Required — and without a playable video the block shows \nnothing at all on the website. \nYes \nposter The still image shown before the video plays. Strongly recommended. No \nStyle → backgroundVariant Light, Dark or Brand band. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 146,
+    "text": "Style → backgroundVariant Light, Dark or Brand band. No \nVideo files are large.  Upload a web-ready MP4. Ask the development team if the file is over about 20 MB — a large video \nmakes the page slow to load for everyone. \nSave, then Publish, then check the page as in section 5.1. \n5.3.6 Coming Soon Teaser \nWhat it is for.  A panel announcing something that is not live yet: a small line, a heading, an introduction, a short \nbenefits list and a call-to-action."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 147,
+    "text": "benefits list and a call-to-action. \nWhere to find it.  This block is available but is not on any published page at present. To use it, add it to a page as \ndescribed in section 8. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \neyebrow The small line above the heading, for example \"Coming in 2027\". No \nheading The heading. No \ndescription The introduction. Rich text. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 148,
+    "text": "heading The heading. No \ndescription The introduction. Rich text. No \nbackgroundImage An optional photo behind the panel. Adding one forces white text and \nfrosted tiles whatever the background setting says. \nNo \nbenefits (repeatable) → text One line per teaser benefit. Yes \nbutton The call-to-action. Label and URL. No \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 28 of 55"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 149,
+    "text": "Version 1.0  ·  29 October 2026  ·  Page 28 of 55 \nField as it appears in Strapi What it controls on the website Required? \nStyles → backgroundVariant Light, Dark or Brand band. Defaults to Dark, which is the design. No \nTwo style settings do nothing here.  Text Colour Variant and Alignment are present in the Styles group but have no effect on \nthis block. \nSave, then Publish, then check the page as in section 5.1. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 150,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 29 of 55 \n5.4 Call-to-action blocks \nShort bands that ask the visitor to do something. \n5.4.1 CTA Section \nWhat it is for.  A band with a headline and either a button or an email sign-up form. \nWhere to find it.  Content Manager → Pages → home-page, qc-festivals → Blocks → CTA Section. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required?"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 151,
+    "text": "What each field controls: \nField as it appears in Strapi What it controls on the website Required? \neyebrow The small line above the headline. Keep it short — a long one wraps onto a \nsecond line. \nNo \nheading The headline. No \nbutton The button, when the email form is switched off. Label and URL. No \nemailCapture Off gives the headline-and-button band. On replaces the button with the \n\"Get Notified\" email form. \nNo \nemailPlaceholder The grey hint text inside the email box. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 152,
+    "text": "\"Get Notified\" email form. \nNo \nemailPlaceholder The grey hint text inside the email box. No \ninterestDropdown → label and \noptions \nAdds a \"Select Interest\" list to the form. Add one Dropdown Option per \nchoice; each needs a Label. \nNo \nsubmitButtonLabel The wording on the form’s submit button. No \nStyles → backgroundVariant Light (white), Dark (deep plum) or Brand (pink). No \nStyles → textColorVariant / \nalignment \nText colour and alignment. No \nSave, then Publish, then check the page as in section 5.1."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 153,
+    "text": "Text colour and alignment. No \nSave, then Publish, then check the page as in section 5.1. \n5.4.2 Announcement Bar \nWhat it is for.  A slim full-width notice: a bold lead-in, a message and an optional link. \nWhere to find it.  This block is available but is not on any published page at present. To use it, add it to a page as \ndescribed in section 8. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nleadText The bold lead-in at the start of the line. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 154,
+    "text": "leadText The bold lead-in at the start of the line. No \nmessage The message itself. No \nlink The underlined link at the end. Label and URL. No \nStyles → backgroundVariant Brand (soft pink, the design), Light (white) or Dark (deep plum). No \nPosition matters.  Put the Announcement Bar first in the Blocks list and it is drawn above the site header, across the top of the \npage. Anywhere further down the list it is just an ordinary strip inside the page."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 155,
+    "text": "page. Anywhere further down the list it is just an ordinary strip inside the page. \nTwo style settings do nothing here.  Text Colour Variant and Alignment have no effect on this block. \nSave, then Publish, then check the page as in section 5.1. \n5.4.3 Benefits Grid \nWhat it is for.  A heading and introduction above a grid of benefit cards, ending in a highlighted call-to-action \ncard. \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 156,
+    "text": "card. \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 30 of 55 \nWhere to find it.  This block is available but is not on any published page at present. To use it, add it to a page as \ndescribed in section 8. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \neyebrow The small line above the heading. No \nheading The section heading. No \ndescription The introduction. Rich text. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 157,
+    "text": "heading The section heading. No \ndescription The introduction. Rich text. No \ncards (repeatable) → title The card title. Yes \ncards → description The card text. Rich text. No \ncards → icon Not shown on the website at present. Leave it empty. No \nctaHeading The wording on the final highlighted card. No \nbutton The button on that final card. Label and URL. No \nStyles → backgroundVariant Light (white, the default), Brand (soft pink) or Dark (deep plum). No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 158,
+    "text": "Styles → backgroundVariant Light (white, the default), Brand (soft pink) or Dark (deep plum). No \nFour cards to a row.  On desktop the cards sit four to a row, two on a tablet and one on a phone. Multiples of four look best. \nTwo style settings do nothing here.  Text Colour Variant and Alignment have no effect on this block. \nSave, then Publish, then check the page as in section 5.1. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 159,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 31 of 55 \n5.5 People blocks \nThese blocks show people. The names, roles, photos and biographies are not typed into the block — they come \nfrom the Person collection, which you edit separately. The block only chooses which people to show and how. \n5.5.1 Leadership Spotlight \nWhat it is for.  One person given a full section: their name, biography and photographs. Two designs."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 160,
+    "text": "Where to find it.  Content Manager → Pages → about-us, power-of-culture → Blocks → Leadership Spotlight. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \neyebrow The small line above the name, for example their role. No \nsecondaryEyebrow A second role label. Leave it empty for the chairperson design (staggered \npair of photos); fill it in for the host design (photo filling the band, centred \ncolumn). \nNo"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 161,
+    "text": "pair of photos); fill it in for the host design (photo filling the band, centred \ncolumn). \nNo \nperson The person to show. Pick an existing entry from the Person collection; \ntheir name, photo and biography come from there. \nNo \nsecondaryImage The large supporting photograph. No \nStyles → imagePosition Photos on the left or the right. No \nStyles → backgroundVariant Light, Dark or Brand band. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 162,
+    "text": "Styles → backgroundVariant Light, Dark or Brand band. No \nTo change the words, edit the Person.  The name and biography shown here are fields on the Person entry. Changing them \nchanges every block that shows that person. \nSave, then Publish, then check the page as in section 5.1. \n5.5.2 Profile Carousel \nWhat it is for.  A sideways-scrolling row of people cards — photo, a label, the name and a short biography. \nWhere to find it.  Content Manager → Pages → chefs-in-residence → Blocks → Profile Carousel."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 163,
+    "text": "Where to find it.  Content Manager → Pages → chefs-in-residence → Blocks → Profile Carousel. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. No \npeople The people to show. Pick several entries from the Person collection; drag \nto reorder. \nNo \nroleLabel The label above each name, for example \"Speciality\". If you leave it empty, \neach person’s own Role field is used. \nNo \ncardButtonLabel The wording on the card’s link. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 164,
+    "text": "each person’s own Role field is used. \nNo \ncardButtonLabel The wording on the card’s link. No \nStyles → showNavArrows Shows the previous / next arrows. On by default. No \nStyles → backgroundVariant Light, Dark or Brand band. No \nWhere the cards link to.  People have no profile page yet. A card links to the first social link on that Person entry, if there is one; \notherwise the card is not a link. A profile page needs development work. \nSave, then Publish, then check the page as in section 5.1."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 165,
+    "text": "Save, then Publish, then check the page as in section 5.1. \n5.5.3 Testimonial Spotlight \nWhat it is for.  Quote cards — one per person, each with their photograph. Several people become a looping \ncarousel. \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 32 of 55 \nWhere to find it.  Content Manager → Pages → qc-open-calls → Blocks → Testimonial Spotlight. \nWhat each field controls:"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 166,
+    "text": "What each field controls: \nField as it appears in Strapi What it controls on the website Required? \neyebrow The small line above each name, for example \"Spotlight: Participants\". No \npeople The people to show. Their quote comes from the Quote field on the \nPerson entry. \nNo \nStyles → showNavArrows Shows the previous / next arrows. No \nThe quote lives on the Person.  To change what someone says here, open the Person collection, find them and edit their Quote \nfield."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 167,
+    "text": "field. \nSave, then Publish, then check the page as in section 5.1. \n5.5.4 Our Team Staff \nWhat it is for.  A row of light cards, one per department, each showing a department name over its email \naddress. \nWhere to find it.  Content Manager → Pages → contact → Blocks → Our Team Staff. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. No \nourTeam (repeatable) → \ndepartment \nThe department name. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 168,
+    "text": "heading The section heading. No \nourTeam (repeatable) → \ndepartment \nThe department name. No \nourTeam → emailStaff The department’s email address. It becomes a clickable mail link. Strapi \nchecks that it is a valid email address. \nNo \nstyle → backgroundVariant Light, Dark or Brand band. No \nSave, then Publish, then check the page as in section 5.1. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 33 of 55 \n5.6 Event blocks"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 169,
+    "text": "Version 1.0  ·  29 October 2026  ·  Page 33 of 55 \n5.6 Event blocks \nThere are two separate sources of events, and it matters which one a block uses. Most blocks pull events live \nfrom the ticketing system (RCX) — you choose a category, not individual events, and the titles, dates, photos and \nprices come from RCX and cannot be edited in Strapi. The External Event block and the Past Events block use \nentries you type into Strapi yourself. \n5.6.1 Events Listings"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 170,
+    "text": "entries you type into Strapi yourself. \n5.6.1 Events Listings \nWhat it is for.  A carousel of programme cards drawn live from a ticketing-system category, with a status filter \n(Currently Running / Upcoming / All). \nWhere to find it.  Content Manager → Pages → experience, qc-festivals, qc-programs, qc-season, qc-talk → \nBlocks → Events Listings. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nTitle The section heading. Required. Yes"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 171,
+    "text": "Title The section heading. Required. Yes \ndescription The copy under the heading. No \neventsFrom → \neventsFromCategory \nWhich ticketing-system category the events come from. Pick from the \nsearchable list; use the refresh arrow beside it if the list looks out of date. \nYes \neventsFrom → Type Narrows to Event, Workshop or Exhibition. \"Any\" shows all. No \neventsFrom → limit The largest number of events to show. No \nbutton A call-to-action at the end of the heading row. Label and URL. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 172,
+    "text": "button A call-to-action at the end of the heading row. Label and URL. No \nshowFilter Shows the status filter. On by default; switch it off for a heading with only \na button. \nNo \nStyle → backgroundVariant Light (white, the default) or Dark (deep plum). No \nYou cannot edit the events here.  Event titles, dates, photos, prices and the small type line above each title all come from the"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 173,
+    "text": "ticketing system. If an event is wrong, it must be corrected there, not in Strapi. If the category is empty or unreachable, the \nsection shows nothing. \nSave, then Publish, then check the page as in section 5.1. \n5.6.2 Events Highlights \nWhat it is for.  A carousel of wide event cards from one ticketing-system category — either what is coming up, \nor what has already happened. \nWhere to find it.  Content Manager → Pages → qc-festivals, qc-season → Blocks → Events Highlights. \nWhat each field controls:"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 174,
+    "text": "What each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading, for example \"This Week’s Highlights\". No \neventsFrom The ticketing-system category, type and limit, as in Events Listings. \nRequired. \nYes \nshowPastEvents Off shows events that have not finished, soonest first. On shows events \nthat are over, most recent first. \nNo \ncardButtonLabel The wording on each card’s link, for example \"View Details\". No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 175,
+    "text": "No \ncardButtonLabel The wording on each card’s link, for example \"View Details\". No \nStyle → backgroundVariant Light (grey cards on white) or Brand (white cards on pink). No \nSave, then Publish, then check the page as in section 5.1. \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 34 of 55 \n5.6.3 Events Showcase \nWhat it is for.  Events from one ticketing-system category in one of three photo-led designs."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 176,
+    "text": "What it is for.  Events from one ticketing-system category in one of three photo-led designs. \nWhere to find it.  Content Manager → Pages → about-us, qc-programs, qc-season → Blocks → Events Showcase. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. Not shown in the Featured layout, which uses the \nevent’s own title. \nNo \ndescription The copy under the heading. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 177,
+    "text": "event’s own title. \nNo \ndescription The copy under the heading. No \neventsFrom The ticketing-system category, type and limit. Required. Yes \ncardButtonLabel The wording on each card’s link. No \nviewAllButton The closing link under the list. Label and URL. No \nStyles → layout Featured (the first event full-width), Overlay carousel (the default) or List \n(rows). \nNo \nStyles → backgroundVariant Light or Brand. No \nStyles → headerLayout Stacked or Split heading and introduction. Used by the List layout. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 178,
+    "text": "Styles → headerLayout Stacked or Split heading and introduction. Used by the List layout. No \nSave, then Publish, then check the page as in section 5.1. \n5.6.4 Events With Download \nWhat it is for.  Full-width photo cards, one per event, each with a logo, the event’s wording, a file to download \nand a booking button. \nWhere to find it.  Content Manager → Pages → qc-festivals → Blocks → Events With Download. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required?"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 179,
+    "text": "What each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading A heading used by screen readers only — it is not shown on screen, but \nplease still fill it in. \nNo \nevents (repeatable) → \nrcxEvent \nThe ticketing-system event. Its title and description are pulled from there. No \nevents → logo The event logo shown on the card. No \nevents → fileToDownload The file the download link gives (for example the festival guide PDF). \nRequired on every entry. \nYes"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 180,
+    "text": "Required on every entry. \nYes \nevents → backgroundMedia The full-width photo or video behind the card. No \ndownloadLabel The wording on the download link. No \nbuttonLabel The wording on the booking button. No \nRequired list.  The Events list itself is required: the page will not save with an empty Events With Download block. \nSave, then Publish, then check the page as in section 5.1. \n5.6.5 External Event"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 181,
+    "text": "Save, then Publish, then check the page as in section 5.1. \n5.6.5 External Event \nWhat it is for.  A row of events that are not sold through the ticketing system — festivals and cultural events you \nenter in Strapi yourself, in the External Event collection. Four designs are available from one block. \nWhere to find it.  Content Manager → Pages → qc-festivals, qc-season → Blocks → External Event. \nWhat each field controls: \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 182,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 35 of 55 \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. No \ndescription The copy under the heading. No \nbutton The call-to-action. Only used by the \"Hero Banner with Left Panel\" design. No \nlayout The design: Banner with Left-Side Card, Image with Details Below, \nThumbnail with Details on the Right, or Hero Banner with Left Panel."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 183,
+    "text": "Thumbnail with Details on the Right, or Hero Banner with Left Panel. \nLeave it empty and you get \"Image with Details Below\". \nNo \nevents The External Event entries to show. Drag to reorder. No \ntimeframe Any, Current, This Week, Upcoming or Past. Narrows the list by date. No \nlimit The largest number of events to show. Defaults to 12. No \nshowFilter Adds a filter beside the heading. Off by default. No \ncardVariant Small, Medium (the default) or Large card. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 184,
+    "text": "cardVariant Small, Medium (the default) or Large card. No \ncardColor Auto, White or Grey card panel. Only applies where the design leaves it \nfree. \nNo \nStyle → backgroundVariant Light, Dark or Brand band. The \"Hero Banner with Left Panel\" design is \ndrawn on its photos, so this setting does not reach it. \nNo \nEdit the event, not the block.  The title, dates, times, place, price, photo, logo, guide file and link all live on the External Event"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 185,
+    "text": "entry in the collection of that name. The block only decides which entries appear and how they look. \nSave, then Publish, then check the page as in section 5.1. \n5.6.6 Past Events \nWhat it is for.  A heading followed by one full-width panel per past event. \nWhere to find it.  Content Manager → Pages → home-page → Blocks → Past Events. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The large centred headline above the panels. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 186,
+    "text": "heading The large centred headline above the panels. No \npast_events The Past Event entries to show. Drag to reorder. No \nEdit the event, not the block.  The title, description, date, photos, attendance figure and link live on the Past Event entry in the \ncollection of that name. \nOne design detail is not editable.  The small photo set inside the headline in the original design is part of an animation and has \nno Strapi field. \nSave, then Publish, then check the page as in section 5.1."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 187,
+    "text": "no Strapi field. \nSave, then Publish, then check the page as in section 5.1. \n5.6.7 Upcoming Experience \nWhat it is for.  The homepage \"Discover Upcoming Experiences\" section: a heading and one card per experience, \neach with an icon, a title, a description, a photo and its own link. \nWhere to find it.  Content Manager → Pages → home-page → Blocks → Upcoming Experience. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 188,
+    "text": "heading The section heading. No \nbuttonText The wording on the \"Show all\" link beside the heading. No \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 36 of 55 \nField as it appears in Strapi What it controls on the website Required? \nexperienceCard (repeatable) \n→ title \nThe card title. No \nexperienceCard → description The card text. No \nexperienceCard → icon The small icon on the card. Upload a PNG or JPG — the Media Library does"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 189,
+    "text": "experienceCard → icon The small icon on the card. Upload a PNG or JPG — the Media Library does \nnot accept SVG files. \nNo \nexperienceCard → cardImage The card photo. No \nexperienceCard → button The card’s own link, for example \"Learn more\". Label and URL. No \n\"Show all\" has no URL field yet.  You can change its wording with buttonText, but not where it goes — it always goes to the \nExperience page. Changing the destination needs development work."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 190,
+    "text": "Experience page. Changing the destination needs development work. \nbuttonText and button are different things.  buttonText is the \"Show all\" link beside the heading. The button inside each \nExperience Card is that card’s own link. \nSave, then Publish, then check the page as in section 5.1. \n5.6.8 Card Carousel \nWhat it is for.  A flexible carousel or grid of cards, with optional tabs. Each tab chooses its own source: articles \nfrom Strapi, or events from the ticketing system."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 191,
+    "text": "from Strapi, or events from the ticketing system. \nWhere to find it.  Content Manager → Pages → chefs-in-residence, experience, home-page, power-of-culture, \nqc-open-calls, qc-programs, qc-season, qc-talk → Blocks → Card Carousel. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. No \nsubtitle The copy under the heading. No \ntabs (repeatable) → label The tab wording. One tab means no tab bar is shown. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 192,
+    "text": "tabs (repeatable) → label The tab wording. One tab means no tab bar is shown. No \ntabs → source Article (from Strapi) or RCX (from the ticketing system). No \ntabs → category For the Article source, which Category to list. No \ntabs → filterValue / sortby / \nlimit \nExtra filtering, sort order (newest or oldest first) and how many cards. No \nsearchInput → searchInput The hint text in the search box. Leave the component out to hide the box. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 193,
+    "text": "sortDropdown (repeatable) A sort list beside the heading. Add Dropdown Options for the choices. No \nviewAllButton A \"View all\" link. Label and URL. No \ncalenderView Switches the carousel to a calendar view. No \nbackgroundImage A photo behind the carousel. Used by the Background overlay display \nstyle. \nNo \nspotlightPerson A Person highlighted beside the cards. No \nStyles → displayStyle Grid, Horizontal scroll, List rows, Background overlay, Full listing, Talk \ncards or Featured experiences. \nNo"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 194,
+    "text": "cards or Featured experiences. \nNo \nStyles → eventCardVariant Which card design to use (Talk, Festival, Dinner, Exhibition, Past festival, \nEvent, Open call or Member exclusive). \nNo \nStyles → cardsPerViewDesktop \n/ cardsPerViewMobile \nHow many cards fit a row. Defaults to four and one. No \nStyles → showDateBadge / \nshowSaveIcon / \nSwitch individual card features and the arrows on and off. No \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 195,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 37 of 55 \nField as it appears in Strapi What it controls on the website Required? \nshowShareIcon / \nshowNavArrows \nStyles → cardButtonLabel The wording on each card’s link. No \nStyles → backgroundVariant / \ntextColorVariant \nBand colour and text colour. No \nThe most complicated block in the system.  Card Carousel has far more settings than any other block, and several combinations"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 196,
+    "text": "of Display Style and Event Card Variant have no finished design. Change the wording, the limits and the tab categories freely; \nplease ask the development team before changing Display Style or Event Card Variant on a live page. \nSave, then Publish, then check the page as in section 5.1. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 38 of 55 \n5.7 Membership blocks"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 197,
+    "text": "Version 1.0  ·  29 October 2026  ·  Page 38 of 55 \n5.7 Membership blocks \nThese two blocks read from the Membership Tier and Member Benefits collections. The purchase flow itself is \nnot controlled from Strapi. \n5.7.1 Membership Tier / Pricing \nWhat it is for.  A pricing card per membership tier: the name, who it suits, the price, the call-to-action and what \nis included. \nWhere to find it.  This block is available but is not on any published page at present. To use it, add it to a page as"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 198,
+    "text": "described in section 8. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. No \ndescription The introduction. Rich text. No \ntiers The Membership Tier entries to show. They are ordered by the Sort Order \nfield on each tier, not by the order in this list. \nNo \nStyles → backgroundVariant Light, Dark (the design) or Brand band. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 199,
+    "text": "No \nStyles → backgroundVariant Light, Dark (the design) or Brand band. No \nPrices are typed, not calculated.  The price, period, tagline, audience bullets, benefit list, cancellation note and button all live \non the Membership Tier entry. Changing a price here changes the words on the page only — it does not change what a \ncustomer is charged. Always tell the development team when a price changes."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 200,
+    "text": "customer is charged. Always tell the development team when a price changes. \nOrder with Sort Order.  To reorder the cards, change the Sort Order number on the Membership Tier entries (lowest first). \nSave, then Publish, then check the page as in section 5.1. \n5.7.2 Member Benefits Carousel \nWhat it is for.  A heading with a button, and a sideways-scrolling row of member benefit cards. \nWhere to find it.  This block is available but is not on any published page at present. To use it, add it to a page as"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 201,
+    "text": "described in section 8. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. No \nviewAllButton The pink button at the end of the heading row. Label and URL. No \nbenefits The Member Benefit entries to show. They are ordered by each entry’s \nSort Order and then its date. \nNo \nlimit The largest number of cards to show. No \nStyles → backgroundVariant Light (white, the default), Brand (soft pink) or Dark (deep plum). No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 202,
+    "text": "Styles → backgroundVariant Light (white, the default), Brand (soft pink) or Dark (deep plum). No \nFour cards to a view.  On desktop four cards fill the row, with the arrows and progress line underneath. The arrows are hidden \nwhen every card already fits. \nSave, then Publish, then check the page as in section 5.1. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 39 of 55 \n5.8 Other content blocks"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 203,
+    "text": "Version 1.0  ·  29 October 2026  ·  Page 39 of 55 \n5.8 Other content blocks \nBlocks that display entries from the other Strapi collections, plus the contact form. \n5.8.1 Logo Grid / Carousel \nWhat it is for.  A row of partner logos, each linking to the partner’s website. \nWhere to find it.  Content Manager → Pages → chefs-in-residence, membership, qc-talk → Blocks → Logo Grid / \nCarousel. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required?"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 204,
+    "text": "What each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading, for example \"Our Partners\". No \npartners The Partner entries to show. Drag to reorder. No \nStyles → showNavArrows Shows the previous / next arrows. On by default. No \nStyles → backgroundVariant Brand (white cards on pink, the default) or Light (pink cards on white). No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 205,
+    "text": "Logos live in the Partner collection.  The logo image, the partner name and the website address are fields on the Partner entry. \nA logo is fitted inside a fixed 331 × 280 pixel box without being cropped, so supply it on a transparent or white background with \na little space around it. \nSave, then Publish, then check the page as in section 5.1. \n5.8.2 Category Tile Grid \nWhat it is for.  One photo tile per programme category, each linking to that category’s page."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 206,
+    "text": "What it is for.  One photo tile per programme category, each linking to that category’s page. \nWhere to find it.  Content Manager → Pages → qc-programs → Blocks → Category Tile Grid. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The section heading. No \ndescription The introduction beside the heading. Rich text. No \nprogram_categories The Programme Category entries to show. Drag to reorder — the order \nhere is the order of the tiles. \nNo"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 207,
+    "text": "here is the order of the tiles. \nNo \nStyle → backgroundVariant Light, Dark or Brand band. No \nTiles come from the category.  A tile shows the Tile Image and Name from the Programme Category entry, and links to the Page \nchosen on that entry. A category with no page chosen gives a tile that does not link anywhere. \nThe tile pattern repeats.  The design lays the tiles out in rows of two and then three, repeating from the sixth tile. Tile photos"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 208,
+    "text": "are tall on desktop, so use a photo whose subject is in the middle. \nSave, then Publish, then check the page as in section 5.1. \n5.8.3 Podcast Episodes \nWhat it is for.  A heading and introduction above a carousel of podcast episode cards. \nWhere to find it.  Content Manager → Pages → power-of-culture → Blocks → Podcast Episodes. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \ntitle The section heading. Required. Yes"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 209,
+    "text": "title The section heading. Required. Yes \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 40 of 55 \nField as it appears in Strapi What it controls on the website Required? \ndescription The copy under the heading. No \npodcast_episodes The Podcast Episode entries to show. Required — the page will not save \nwith none chosen. \nYes \nlimit The largest number of cards to show. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 210,
+    "text": "with none chosen. \nYes \nlimit The largest number of cards to show. No \nEpisode details live in the collection.  The cover image, episode label, title, description and host come from the Podcast Episode \nentry. \nSave, then Publish, then check the page as in section 5.1. \n5.8.4 Publication Promotion \nWhat it is for.  A single book or publication on a panel, with its cover, the author, a description and a button. \nWhere to find it.  Content Manager → Pages → power-of-culture → Blocks → Publication Promotion."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 211,
+    "text": "Where to find it.  Content Manager → Pages → power-of-culture → Blocks → Publication Promotion. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nPublication The Publication entry to show. No \nbuttonLabel The wording on the button. The button’s destination is the CTA URL on \nthe Publication entry. \nNo \nbackgroundTint Light, Dark or Brand tint. No \nStyle → imagePosition / \nbackgroundVariant \nWhich side the book sits on, and the band colour. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 212,
+    "text": "Style → imagePosition / \nbackgroundVariant \nWhich side the book sits on, and the band colour. No \nA bare web address still works.  If the Publication’s CTA URL is typed without \"https://\", the website adds it. If the address \ncannot be understood at all, the button is hidden rather than shown broken. \nSave, then Publish, then check the page as in section 5.1. \n5.8.5 Contact Section \nWhat it is for.  The contact page: an introduction and head-office details beside the enquiry form. The wording"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 213,
+    "text": "of every form field is editable here. \nWhere to find it.  Content Manager → Pages → contact → Blocks → Contact Section. \nWhat each field controls: \nField as it appears in Strapi What it controls on the website Required? \nheading The heading on the dark panel. No \ndescription The introduction under it. No \nbackgroundImage A photo behind the panel. No \nofficeHeading The heading above the office details. No \nofficeDetails (repeatable) → \nlabel / value"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 214,
+    "text": "officeDetails (repeatable) → \nlabel / value \nOne labelled detail per entry, for example LOCATION / Doha, Qatar. Both \nparts are required. \nYes \nformHeading The heading on the white form card. No \nformFields (repeatable) → \nname \nWhich form field this wording belongs to: Name, Email, Subject or \nMessage. Required, and each one should appear only once. \nYes \nformFields → label The label shown above the box. Required. Yes \nformFields → placeholder The grey hint text inside the box. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 215,
+    "text": "formFields → placeholder The grey hint text inside the box. No \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 41 of 55 \nField as it appears in Strapi What it controls on the website Required? \nformFields → helperText Small explanatory text under the box. No \nformFields → required Whether the visitor must fill the field in. On by default. No \nsubjectOptions → options The choices in the Subject list. See the warning below. No"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 216,
+    "text": "subjectOptions → options The choices in the Subject list. See the warning below. No \nsubmitButtonLabel The wording on the send button. No \nsuccessMessage The message shown after a successful send. No \nerrorMessage Not used by the website at present. Leave it as it is. No \nThe Subject choices are fixed in the system.  Submitted enquiries are stored with one of four fixed subjects: general inquiries,"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 217,
+    "text": "membership support, press & media, partnerships. You can change the wording a visitor sees in the Subject list, but adding a \nfifth subject needs development work. \nChanging the \"name\" value breaks the form.  The name setting on each form field is what connects the box to the stored \nenquiry. Change the Label freely; do not change the name unless the development team asks you to. \nSave, then Publish, then check the page as in section 5.1."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 218,
+    "text": "Save, then Publish, then check the page as in section 5.1. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 42 of 55 \n6. Managing images, videos and files \n6.1 The Media Library \nEvery file you upload goes into one shared Media Library. You can reach it from the left-hand navigation, or from \ninside any media field on a block. A file in the library can be used by as many blocks and pages as you like."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 219,
+    "text": "[ SCREENSHOT PLACEHOLDER — Figure 6 ] \nCapture: The Media Library with several uploaded files visible. \nAdd numbered callouts for: the Add more assets button; the search and filter controls; one file card; the folder list \nFigure 6. The Media Library. \n6.2 Uploading a new file \n31. Open the Media Library, or open a media field on a block and select its add area. \n32. Select Add more assets, then either drag files onto the window or select From computer. \n33. Wait for each file to finish uploading."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 220,
+    "text": "33. Wait for each file to finish uploading. \n34. Fill in Alternative text for every photograph. This is the short description a blind visitor hears, and it is \nwhat shows if the picture fails to load. One plain sentence describing what is in the picture is right; do not \nlist keywords. \n35. Select Upload, then Finish. \n6.3 Replacing a picture already used on a page \nThere are two ways, and they are not the same: \nMethod What it does When to use it \nChange the picture in the block \n(section 5.1.2)"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 221,
+    "text": "Method What it does When to use it \nChange the picture in the block \n(section 5.1.2) \nOnly that one block changes. Every other place \nthe old picture is used keeps it. \nAlmost always. This is the safe \nmethod. \nReplace the file in the Media Library Every block and page using that file changes at \nonce. \nOnly when you genuinely want the \nfile changed everywhere, for \nexample a corrected logo."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 222,
+    "text": "once. \nOnly when you genuinely want the \nfile changed everywhere, for \nexample a corrected logo. \nDeleting from the Media Library  Deleting a file from the Media Library removes it from every page that uses it, and those \npictures will be gone from the website. Remove the picture from the block instead unless you are certain the file is used \nnowhere. \n6.4 File formats this project accepts \nThe system is configured to accept the following, and nothing else: \nKind of file Accepted"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 223,
+    "text": "The system is configured to accept the following, and nothing else: \nKind of file Accepted \nImages JPG, PNG, WebP, GIF and other standard web image formats. SVG files are refused — if you \nhave a logo or icon as an SVG, ask for a PNG version. \nVideo MP4 and other standard web video formats. \nAudio MP3 and other standard web audio formats. \nDocuments PDF, Word (.doc and .docx), Excel and PowerPoint, plain text and CSV."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 224,
+    "text": "Documents PDF, Word (.doc and .docx), Excel and PowerPoint, plain text and CSV. \nRefused outright Programs and scripts of any kind. These are blocked for security reasons. \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 43 of 55 \n6.5 Sizes and proportions \nThe following sizes come from this project’s own designs. They are the sizes at which pictures are actually drawn"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 225,
+    "text": "on a large screen, so a picture at least this big will always look sharp. \nWhere the picture is used Drawn at (desktop) Supply at least \nHero Section background Full width of the screen 2400 pixels wide, landscape \nFeature Split — single large image 880 × 724 pixels 1760 × 1448 pixels \nFeature Split — two-image split A narrow 357 and a wide 956 pixel \nimage \nTwice those widths \nCategory Tile Grid tile 464 pixels tall, tall crop 1200 pixels tall, portrait"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 226,
+    "text": "Twice those widths \nCategory Tile Grid tile 464 pixels tall, tall crop 1200 pixels tall, portrait \nPillar Cards card photo 464 pixels wide 1000 pixels wide \nPartner logo (Logo Grid) Fitted inside 331 × 280 pixels, never \ncropped \n660 × 560 pixels, transparent \nbackground \nStatement Heading inline photo 112 × 112 pixel square 400 × 400 pixels; a 16:9 photo is \ncropped to the square \nNumbered Steps step photo 140 pixels wide 400 pixels wide"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 227,
+    "text": "cropped to the square \nNumbered Steps step photo 140 pixels wide 400 pixels wide \nUpcoming Experience card icon About 55 pixels square 200 × 200 pixels, PNG \nPublication cover 660 pixels wide 1400 pixels wide \nPodcast episode cover 324 to 548 pixel square 1100 × 1100 pixels, square \nGeneral best practice, not a project rule  The following are sensible defaults rather than requirements of this project: keep a"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 228,
+    "text": "photograph under about 500 KB and a background photograph under about 1 MB; save photographs as JPG and pictures \nneeding transparency as PNG; keep videos under about 20 MB and supply a poster image with every video. No file-size limit is \nconfigured in this project, so nothing stops you uploading a very large file — but a large file makes the page slow for visitors. \n6.6 Cropping and what the website does to your picture"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 229,
+    "text": "6.6 Cropping and what the website does to your picture \n• Pictures are cropped to fill their space, from the centre outwards. Put the important part of the picture in \nthe middle, not at an edge. \n• The Media Library lets you set a focal point on a picture, but the website does not read it yet, so every \npicture is cropped around its centre. \n• Background photographs in dark bands are drawn darkened, with text over them. Choose a photograph with"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 230,
+    "text": "a calm area where the text will sit, and avoid text inside the photograph itself. \n• The Page Title block darkens and tints its photograph heavily by design, so it will not look like the original. \n6.7 Avoiding broken and wrong pictures \n• Only pictures and videos are drawn. If you put a PDF or an audio file into a media field that expects a \npicture, nothing is drawn — the space is simply empty. \n• Where a block takes several pictures, the order you add them is the order they are used, and in some"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 231,
+    "text": "designs the first and second pictures have different jobs. Check the block’s entry in section 5 before \nreordering. \n• In the Image collage layout of Feature Split, only the first five pictures are used. A sixth will not appear \nanywhere. \n• After replacing a picture, always look at the published page. A picture that is the wrong shape is the most \ncommon visible mistake. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 44 of 55"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 232,
+    "text": "Version 1.0  ·  29 October 2026  ·  Page 44 of 55 \n7. Saving, publishing and checking \n7.1 Draft and published are two different things \nPages on this website keep two versions at once: a draft that only you can see in Strapi, and a published version \nthat the public sees. Save writes the draft. Publish copies the draft over the published version. Nothing you type \nreaches the public website until you publish. \nThe right-hand panel of the editing screen always tells you where you stand:"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 233,
+    "text": "The right-hand panel of the editing screen always tells you where you stand: \nStatus What it means \nDraft The page has never been published. Visitors cannot reach it at all. \nPublished The live version matches your draft. There is nothing waiting to go out. \nModified The page is live, but you have saved changes that have not been published yet. The public is still \nseeing the older version. \n7.2 Saving \n36. Make your changes. \n37. Select Save, at the top right of the editing screen."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 234,
+    "text": "7.2 Saving \n36. Make your changes. \n37. Select Save, at the top right of the editing screen. \n38. A short confirmation appears. If instead a field turns red, a required field is empty — fill it in and save \nagain. \nSave often  Strapi does not save automatically. If you close the tab, navigate away or lose your connection before saving, your \ntyping is lost. Save after each block you finish. \n7.3 Publishing and unpublishing"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 235,
+    "text": "typing is lost. Save after each block you finish. \n7.3 Publishing and unpublishing \n39. Save first. Publish publishes the saved draft, so anything unsaved will not go out. \n40. Select Publish in the right-hand panel. \n41. If a confirmation appears, confirm it. \n42. The status changes to Published. \nTo take a page off the public website, open it and select Unpublish. The page becomes a draft again: it"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 236,
+    "text": "disappears from the website and its address stops working, but nothing you have written is lost, and you can \npublish it again at any time. \n[ SCREENSHOT PLACEHOLDER — Figure 7 ] \nCapture: The right-hand publishing panel with a page in the Modified state, so that Save, Publish and the status are all visible \ntogether. \nAdd numbered callouts for: the Save button; the Publish button; the status indicator; the Unpublish option; the language selector \nFigure 7. The publishing controls and the document status."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 237,
+    "text": "Figure 7. The publishing controls and the document status. \n7.4 Checking the result \n43. Open the public website in a different browser tab — not the Strapi tab. \n44. Go to the page: the site address, then the language code, then the slug. For example https://<your-\nwebsite-address>/en/about-us. \n45. Reload the page. \n46. Check the section you changed, then scroll the whole page to be sure nothing else moved. \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 238,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 45 of 55 \n47. Check the page on a phone as well, or narrow your browser window. Several sections are laid out quite \ndifferently on a small screen. \n \nFigure 8. The published website. This is what visitors see, and it is where every change should be checked after publishing. \n7.5 Why a change may not appear at once"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 239,
+    "text": "7.5 Why a change may not appear at once \nThe website keeps a short-lived copy of its content so that pages load quickly. This means a published change is \nnormally visible within about a minute, not instantly. If it has not appeared: \n48. Wait a full minute and reload. \n49. Reload while holding Shift, or open the page in a private browsing window. This rules out your own \nbrowser’s cache. \n50. Go back to Strapi and confirm the status reads Published and not Modified. A saved-but-unpublished"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 240,
+    "text": "change is the most common cause by far. \n51. Confirm you were editing the page whose slug matches the address you are looking at. \n52. If it has still not appeared after several minutes, contact the development team — do not publish again \nrepeatedly. \nAbout previews  The website does support a private preview of unpublished content, but at present there is no \"Open preview\" \nbutton inside the Strapi admin panel — it has to be opened with a special address held by the development team. If you need to"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 241,
+    "text": "review a page before it goes live, ask them for that address. Otherwise, publish and check, and unpublish again if something is \nwrong."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 242,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 46 of 55 \n8. Adding, reordering and removing Page Blocks \n8.1 Adding a block \n53. Open the page and scroll to the bottom of the Blocks list. \n54. Select Add a component to Blocks. \n55. A panel opens listing all 40 block types, grouped and searchable. Type part of a name to narrow it. \n56. Select the block you want. It is added at the end of the list, already open."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 243,
+    "text": "56. Select the block you want. It is added at the end of the list, already open. \n57. Fill in its fields. Use its entry in section 5 to see what each one does and which are required. \n58. Drag it into position (section 8.3). \n59. Save, then Publish, then check the page. \n[ SCREENSHOT PLACEHOLDER — Figure 9 ] \nCapture: The block chooser open, showing the list of available block types."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 244,
+    "text": "Capture: The block chooser open, showing the list of available block types. \nAdd numbered callouts for: the Add a component to Blocks button; the search box in the chooser; several block names in the list \nFigure 9. Choosing a block type to add. \n8.2 Choosing the right block type \nWork from what you want the section to look like, then check the block’s entry in section 5. Some useful starting \npoints: \nIf you want... Use \nA banner at the top of a page Hero Section"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 245,
+    "text": "points: \nIf you want... Use \nA banner at the top of a page Hero Section \nA large statement between two sections Statement Heading, or Text Intro \nOrdinary body copy with a heading Rich Text Section \nText beside one or more photographs Feature Split \nA row of numbered figures Stats Block \nA list of questions and answers FAQ Accordion \nA \"how it works\" list of steps Numbered Steps \nA dated history Timeline, or Project Milestones \nA band asking visitors to sign up or act CTA Section"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 246,
+    "text": "A band asking visitors to sign up or act CTA Section \nA thin notice across the top of the page Announcement Bar, placed first in the list \nA list of events sold through the ticketing system Events Listings, Events Highlights or Events Showcase \nA list of events you enter yourself External Event \nA row of partner logos Logo Grid / Carousel \nPeople — one person featured, or a row of them Leadership Spotlight, or Profile Carousel \nQuotes from people Testimonial Spotlight \nA full-width video Video Feature"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 247,
+    "text": "Quotes from people Testimonial Spotlight \nA full-width video Video Feature \n8.3 Reordering blocks \n60. Collapse every block first. Dragging is much easier when the list is short. \n61. Hover over the bar of the block you want to move. A six-dot drag handle appears at its left. \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 47 of 55 \n62. Hold the handle and drag the bar up or down to its new position, then release."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 248,
+    "text": "62. Hold the handle and drag the bar up or down to its new position, then release. \n63. Save, then Publish, then check the page from top to bottom. \nOrder matters more than you might expect  Four things on this website depend on where a block sits in the list. An \nAnnouncement Bar sits above the site header only when it is first in the list. A Page Title must come immediately before the"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 249,
+    "text": "Rich Text Sections it belongs to, or the two-column legal layout breaks. Consecutive Rich Text Sections are joined into one \ncolumn, so moving another block between them splits that column. And on the homepage, the first Hero Section is always \ndrawn in the logo style, so moving it from first place changes how it looks. Reorder deliberately, and check the whole page \nafterwards. \n8.4 Duplicating"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 250,
+    "text": "afterwards. \n8.4 Duplicating \nStrapi does not offer a way to duplicate a single block. To create a similar section, add a new block of the same \nkind and fill in its fields. A whole page can be duplicated from the Pages list: open the page and look for \nDuplicate in the menu at the top right. Remember to give the copy a new Slug before saving. \n8.5 Removing a block \n64. Before you delete anything, make a note of what the block contains — copy the wording into a"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 251,
+    "text": "64. Before you delete anything, make a note of what the block contains — copy the wording into a \ndocument, and note which pictures it used. There is no undo. \n65. Collapse the block so you can be sure which one you have. \n66. Select the dustbin icon on the right of its bar. \n67. The block disappears from the list. Nothing is removed from the website yet. \n68. Check the rest of the page in Strapi, especially the points in section 8.3."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 252,
+    "text": "68. Check the rest of the page in Strapi, especially the points in section 8.3. \n69. Save, then Publish. The section is now gone from the public website. \nWhat deleting affects, and what it does not  Deleting a block removes that section from this page only. Pictures stay in the \nMedia Library, and entries it pointed at — People, Partners, Events, Programme Categories — are untouched and still used by"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 253,
+    "text": "other pages. What is lost is the wording you typed into the block itself. If you are unsure, consider unpublishing the page \ninstead, or ask the development team before deleting. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 48 of 55 \n9. Common mistakes and troubleshooting \nThe first three entries below are specific to how this website is built. The rest are general advice that applies to \nStrapi in general."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 254,
+    "text": "Strapi in general. \n9.1 Specific to this website \nProblem Likely cause and what to do \nMy change is saved but the website still \nshows the old content. \nCheck the status in the right-hand panel. If it reads Modified, you saved but did not \npublish — select Publish. If it reads Published, the website’s short-lived copy of the \ncontent has not refreshed yet: wait a minute and reload. \nA banner suddenly looks completely \ndifferent after I edited it."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 255,
+    "text": "A banner suddenly looks completely \ndifferent after I edited it. \nThe Hero Section has no layout setting: its design is chosen by which fields you filled \nin. Filling or emptying Byline or Meta Tag And Date switches the design. Put the field \nback as it was, save and publish. See section 5.3.1. \nA button has disappeared from the \npage. \nThe URL is not in an accepted form, so the website hides the button rather than \nshow a broken link. Internal pages need a leading slash (/about-us); external sites"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 256,
+    "text": "show a broken link. Internal pages need a leading slash (/about-us); external sites \nneed the full https:// address. See section 5.1.4. \nA whole section has disappeared from \nthe page. \nThree common causes. A Video Feature with no playable video draws nothing. An \nevents block whose category is empty or unreachable draws nothing. And a block \nwhose required fields are empty may draw nothing useful. Open the block and \ncheck its required fields and its events category."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 257,
+    "text": "check its required fields and its events category. \nThe events in a section are wrong, and I \ncannot find them in Strapi. \nThose events come from the ticketing system, not from Strapi. Their titles, dates, \nphotographs and prices must be corrected there. The only things you control in \nStrapi are the heading, the category chosen, the type, the limit and the button \nwording. See section 5.6. \nMy jump link no longer scrolls to the \nright section."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 258,
+    "text": "wording. See section 5.6. \nMy jump link no longer scrolls to the \nright section. \nJump-link names are made from section headings. Rewording a heading changes its \nname. Update the button URL to match the new heading. See section 5.1.4. \nThe legal page layout has broken — the \ntext is no longer beside the photograph. \nA Page Title must sit immediately before its Rich Text Sections, with nothing in \nbetween. Move the blocks back into that order."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 259,
+    "text": "between. Move the blocks back into that order. \nA picture shows as an empty space. The file is probably not a picture or a video — a PDF or audio file in a picture field \ndraws nothing. Replace it with a JPG or PNG. If the file is an SVG, ask for a PNG \nversion; SVG is not accepted. \nI need a block or a field that does not \nexist. \nSeveral known gaps exist: Numbered Feature Row items have no picture, the \nTimeline has no heading, Upcoming Experience’s \"Show all\" has no destination field,"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 260,
+    "text": "Timeline has no heading, Upcoming Experience’s \"Show all\" has no destination field, \nand people have no profile page. These need development work — contact the \ndevelopment team. \n9.2 General Strapi troubleshooting \nProblem What to do \nA red message appears and the page \nwill not save. \nA required field is empty or a value is not allowed. Scroll up through the whole form \nlooking for red outlines — the problem is often inside a collapsed block or a list \nentry. Fill it in and save again."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 261,
+    "text": "entry. Fill it in and save again. \nThe Slug is rejected as already in use. Another page already has it. Slugs must be unique. Choose a different one, in lower-\ncase letters, numbers and single hyphens only. \nThe SEO group will not save. Opening the SEO group makes Meta Title and Meta Description required. Fill in \nboth, or leave the group entirely alone. \nI cannot see the Publish button, or it is \ngreyed out. \nYour account may not have permission to publish. Ask your administrator;"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 262,
+    "text": "greyed out. \nYour account may not have permission to publish. Ask your administrator; \npermissions are set per role. \nI deleted something by mistake and \nhave not saved. \nLeave the page without saving. The draft on the server is unchanged, so reopening \nthe page brings your content back. If you have already saved, contact the \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 49 of 55 \nProblem What to do"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 263,
+    "text": "Version 1.0  ·  29 October 2026  ·  Page 49 of 55 \nProblem What to do \ndevelopment team quickly — the sooner you ask, the better the chance of \nrecovering it from a backup. \nTwo of us edited the same page and one \nset of changes is gone. \nStrapi keeps one draft per page: the last save wins. Agree who is editing which page \nbefore you start. \nAn events list is empty and shows an \nerror about settings. \nThe connection to the ticketing system is not available. Use the refresh arrow beside"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 264,
+    "text": "The connection to the ticketing system is not available. Use the refresh arrow beside \nthe field once; if it persists, contact the development team. It is not something you \ncan fix in Strapi. \nThe admin panel will not load at all. Confirm the address, then contact the development team. This is a system problem, \nnot a content one. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 50 of 55 \n10. Best practice and safety"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 265,
+    "text": "Version 1.0  ·  29 October 2026  ·  Page 50 of 55 \n10. Best practice and safety \n10.1 Before you start editing \n□ Confirm you have the right page: check the Slug against the address of the page you looked at on the \nwebsite. \n□ Open the public page in another tab so you can compare before and after. \n□ For anything substantial, copy the existing wording into a document first. There is no undo in Strapi."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 266,
+    "text": "□ Decide whether the change belongs on this page or in a shared collection. Editing a Person changes every \npage that shows them. \n10.2 Before you publish \n□ Read the new wording through once more, out loud if you can. Check spelling, capitalisation and names. \n□ Check every link you touched: internal links start with a slash, external links with https://. \n□ Check that external links are set to open in a new tab, and internal ones are not."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 267,
+    "text": "□ Check that external links are set to open in a new tab, and internal ones are not. \n□ Look at every picture you changed: right shape, right subject, not stretched, and alternative text filled in. \n□ Check that no required field is empty — the page saved, so this should be true, but confirm it. \n□ Confirm the Blocks list is still in the order you intended. \n□ Check the page on a narrow window or a phone as well as a desktop screen. \n10.3 Working safely"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 268,
+    "text": "□ Check the page on a narrow window or a phone as well as a desktop screen. \n10.3 Working safely \n□ Change one thing at a time, publish, and check. A page with ten simultaneous changes is hard to put right. \n□ Leave fields you do not understand exactly as they are, particularly a Display Style, an Event Card Variant, a \nJSON field or a form field’s name. \n□ Preserve the page structure. Add and reword inside blocks freely; reorder and delete blocks deliberately and \nwith a note of what was there."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 269,
+    "text": "with a note of what was there. \n□ Never change a Slug on a live page without asking the development team. \n□ Do not delete files from the Media Library to tidy up. Remove the picture from the block instead. \n□ Tell the development team whenever a membership price or a payment-related link changes. \n□ When something looks wrong and you cannot see why, unpublish the page rather than leave a broken page \nlive, and then ask for help."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 270,
+    "text": "live, and then ask for help. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 51 of 55 \n11. Quick reference \n11.1 The usual routine \n70. Log in at https://<your-strapi-address>/admin \n71. Open the page: Content Manager → Pages → your page. Check the Slug is the right one. \n72. Find the block: scroll to Blocks and open the section you need. Count down from the top of the page if \nyou are unsure."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 271,
+    "text": "you are unsure. \n73. Make the change: edit the text, replace the picture, or update the button label and URL. \n74. Save: select Save. Fix any red fields and save again. \n75. Publish: select Publish. Confirm the status now reads Published, not Modified. \n76. Check: open https://<your-website-address>/en/<slug> in another tab and reload. Allow up to a minute. \nCheck a narrow window too. \n11.2 One-line answers \nQuestion Answer \nWhere is the page content? Content Manager → Pages → the page → Blocks."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 272,
+    "text": "Question Answer \nWhere is the page content? Content Manager → Pages → the page → Blocks. \nWhy is my change not live? Status reads Modified: you saved but did not publish. \nHow long until it shows? Normally under a minute after publishing. \nHow do I link to another page here? A slash and the slug, for example /about-us. No language code. \nHow do I link to another website? The full https:// address, with Open In New Tab switched on."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 273,
+    "text": "How do I link to another website? The full https:// address, with Open In New Tab switched on. \nHow do I reorder sections? Collapse the blocks, then drag by the six-dot handle. \nHow do I add a section? Add a component to Blocks, at the bottom of the list. \nWhere do event details come from? The ticketing system, for most event blocks. Not editable in Strapi. \nWhere do names and biographies come \nfrom? \nThe Person collection, not the block. \nCan I undo? No. Copy anything substantial before you change it."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 274,
+    "text": "Can I undo? No. Copy anything substantial before you change it. \nCan I use an SVG logo? No. Ask for a PNG. \nHow do I take a page off the website? Open it and select Unpublish. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 52 of 55 \nAppendix A. The content behind the blocks \nSeveral blocks show entries from other lists in Strapi rather than words typed into the block. If you need to"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 275,
+    "text": "change what one of those blocks says, this table tells you which list to open. All of them are under Content \nManager → Collection Types. \nList in Strapi What it holds Blocks that use it \nPages Every page: Title, Slug, Blocks and SEO. — \nPerson Name, role, type, photograph, biography, quote and \nsocial links. \nLeadership Spotlight, Profile Carousel, \nTestimonial Spotlight, Card Carousel \nPartner Name, logo and website address. Logo Grid / Carousel"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 276,
+    "text": "Testimonial Spotlight, Card Carousel \nPartner Name, logo and website address. Logo Grid / Carousel \nProgram Category Name, slug, tile image, description and the page it \nlinks to. \nCategory Tile Grid \nExternal Event Events you enter yourself: heading, dates, times, \nplace, price, category, photograph, logo, guide file \nand button. \nExternal Event \nPast Events Title, description, date, photographs, attendance \nfigure and link. \nPast Events \nPodcast Episode Show title, episode label, host, cover image,"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 277,
+    "text": "figure and link. \nPast Events \nPodcast Episode Show title, episode label, host, cover image, \ndescription, media address and date. \nPodcast Episodes \nPublication Title, date, author, description, cover image and call-\nto-action address. \nPublication Promotion \nMembership Tier Tier name, group, tagline, who it suits, price, benefits, \nbutton and sort order. \nMembership Tier / Pricing \nMember Benefits Title, label, image, date, venue, link and sort order. Member Benefits Carousel"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 278,
+    "text": "Member Benefits Title, label, image, date, venue, link and sort order. Member Benefits Carousel \nArticle News and media articles: title, type, date, author, \nimages, body and category. \nCard Carousel (Article tabs) \nCategory Article categories. Card Carousel (Article tabs) \nAuthor Article authors. Via Article \nContact Submission Enquiries sent through the contact form. Read them \nhere; do not edit them. \nContact Section (receives) \nMenu The site navigation menus. Site header and footer, not page blocks"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 279,
+    "text": "Menu The site navigation menus. Site header and footer, not page blocks \nGlobal (single type) Site name, description, favicon and default search-\nengine wording. \nWhole site \nShared content changes everywhere  Editing a Person, Partner or Programme Category changes every page that shows it. \nBefore you edit one, consider where else it appears — section 4.4 lists which pages use which block. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 280,
+    "text": "Qatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 53 of 55 \nAppendix B. Working in Arabic \nThe system is prepared for two languages: English, which is the default, and Arabic. On a page entry, the \nlanguage selector in the right-hand panel switches between them, and each language has its own Title, Slug, \nBlocks and SEO. \nAt present every page exists in English only. Creating the Arabic version of a page is a substantial piece of work"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 281,
+    "text": "— the whole Blocks list has to be rebuilt in Arabic — and the connection between the Arabic content and the \nArabic side of the public website has not been confirmed. Please speak to the development team before \nstarting. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 54 of 55 \nAppendix C. Screenshots still to be captured \nMost of the figures in this guide are genuine screenshots of your own Strapi admin panel and website. Three are"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 282,
+    "text": "still to be captured; until they are, they appear as clearly marked placeholder boxes in the text. \nWhen capturing the remaining screens, take them from a development or staging environment rather than \nproduction, and check each one for email addresses, personal details and anything else confidential before it \ngoes into the document. Never capture a screen showing a password or an access token. \nFigures already included \nFigure What it shows"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 283,
+    "text": "Figures already included \nFigure What it shows \nFigure 1 The Strapi login screen. Enter your own email address and password here. \nFigure 2 The home screen after logging in. The icons down the far left are the main areas; Content Manager is the \nsecond one, the pen. The panels show what was last edited and last published. \nFigure 3 The Pages list. Collection Types are listed down the left, with Pages selected. Use the search icon or Filters to"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 284,
+    "text": "narrow the list, and the language selector at the top right to switch between English and Arabic. \nFigure 4 The About Us page open for editing: Title and Slug at the top, the Blocks list with its five sections collapsed, the \nSEO group below, and the Publish and Save buttons in the panel on the right. \nFigure 5 The same page with its first block opened. Each block bar carries, on its right, a dustbin to delete the block, a \nsix-dot handle to drag it, and a menu of further actions."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 285,
+    "text": "six-dot handle to drag it, and a menu of further actions. \nFigure 8 The published website. This is what visitors see, and it is where every change should be checked after \npublishing. \nFigures still to be captured \nFigure Caption it carries What to capture \nFigure 6 The Media Library. The Media Library with several uploaded files visible.  Callouts: the Add \nmore assets button; the search and filter controls; one file card; the folder \nlist. \nFigure 7 The publishing controls and the \ndocument status."
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 286,
+    "text": "list. \nFigure 7 The publishing controls and the \ndocument status. \nThe right-hand publishing panel with a page in the Modified state, so that \nSave, Publish and the status are all visible together.  Callouts: the Save \nbutton; the Publish button; the status indicator; the Unpublish option; the \nlanguage selector. \nFigure 9 Choosing a block type to add. The block chooser open, showing the list of available block types.  Callouts: \nthe Add a component to Blocks button; the search box in the chooser;"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 287,
+    "text": "the Add a component to Blocks button; the search box in the chooser; \nseveral block names in the list. \nEach placeholder in the text already carries its caption, so a captured screenshot can be dropped straight in over \nthe dashed box. \nOnce the last three screenshots are in place, change the Status line on the cover page to read “Complete”. \n  \nQatar Creates Website  —  Content Editor’s Guide to Page Blocks in Strapi \nVersion 1.0  ·  29 October 2026  ·  Page 55 of 55"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 288,
+    "text": "Version 1.0  ·  29 October 2026  ·  Page 55 of 55 \nAppendix D. Notes for the development team \nThese points came up while this guide was being written from the project’s source. They are recorded here for \nthe development team rather than for content editors. \n• The Pages list contains entries with the slugs \"membership\" and \"media-news\". The public website reserves \nany address beginning with \"members\", and has its own route at /media-news/<article>, so neither page is"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 289,
+    "text": "likely to open on the public site. Both should be renamed or the reserved list revisited. \n• Strapi’s own preview feature is not configured, so there is no \"Open preview\" button in the admin panel, \nalthough the website provides the preview endpoint. Adding the preview configuration would give editors a \nproper draft preview. \n• No publish webhook is registered in the environment that was inspected, so published changes become"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 290,
+    "text": "visible only when the website’s cache expires (60 seconds by default) rather than immediately. Registering \nthe revalidation webhook would make publishing feel instant. \n• The Error Message field on the Contact Section block is never read by the website. \n• Two components exist but are not available on Pages: Partner Banner and Plan Overview Panel. \n• Known gaps noted in the website code: no picture on a Numbered Feature Row item; no video for its play"
+  },
+  {
+    "source": "Strapi_Page_Blocks_Client_Guide (2).pdf",
+    "chunk_number": 291,
+    "text": "button; no heading on the Timeline block; no destination field for the \"Show all\" link on Upcoming \nExperience; no profile page for a Person; the Value Card icon is not drawn in Benefits Grid; and the Media \nLibrary focal point is not read by the website. \n• The Pages locales configured are \"en\" and \"ar-QA\", while the website’s locale codes are \"en\" and \"ar\". This \nmismatch should be confirmed before Arabic content is created."
+  }
+]

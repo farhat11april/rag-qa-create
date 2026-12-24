@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Environment files
+.env
+.env.*
+!.env.local.example
+
+# Chroma/local data
+chroma_db/
+
+# Next.js frontend
+web/node_modules/
+web/.next/
+web/.env.local
